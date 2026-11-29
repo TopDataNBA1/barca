@@ -5180,6 +5180,20 @@
       "hora": "15:47",
       "ts": "2026-11-29T15:47:49.948653",
       "collage": "collages/collage_1795963669463827.webp"
+    },
+    {
+      "text": "43è partit de Lliga per a Joan Garcia amb el Barça. Supera Riqui Puig (2018-2022). Empata amb Alcoriza (1931-1935) i Juanito (1971-1975) en el ➡️ 261è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "15:48",
+      "ts": "2026-11-29T15:47:49.948653",
+      "collage": "collages/collage_1795963669753734.webp"
+    },
+    {
+      "text": "178è partit oficial per a Eric Garcia amb el Barça. Supera Bosch (1951-1959). Empata amb Benítez (1961-1968) en el ➡️ 102è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "15:49",
+      "ts": "2026-11-29T15:47:50.463504",
+      "collage": "collages/collage_1795963670028627.webp"
     }
   ],
   "baseline": {
@@ -25055,9 +25069,9 @@
   "match_rival": "Deportivo De La Coruna",
   "proper_partit": {
     "descripcio": "Lliga · Deportivo De La Coruna - Barça",
-    "compte_enrere": "0d 0h 29m 26s",
-    "kickoff_ts": 1795965300
+    "compte_enrere": "0d 0h 25m 13s",
+    "kickoff_ts": 1795965299
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "15:47:53"
+  "ultima_actualitzacio": "15:49:53"
 }
