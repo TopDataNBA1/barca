@@ -5404,6 +5404,13 @@
       "hora": "17:44",
       "ts": "2026-11-29T17:44:36.286030",
       "collage": "collages/collage_1795970675830146.webp"
+    },
+    {
+      "text": "79è partit de Lliga per a Christensen amb el Barça. Supera Roger (1994-1999). Empata amb Busquets (1990-1999) en el ➡️ 165è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "17:45",
+      "ts": "2026-11-29T17:44:36.286030",
+      "collage": "collages/collage_1795970676088079.webp"
     }
   ],
   "baseline": {
@@ -25283,5 +25290,5 @@
     "kickoff_ts": 1795965487
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "17:44:39"
+  "ultima_actualitzacio": "17:45:39"
 }
