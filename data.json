@@ -5439,6 +5439,13 @@
       "hora": "18:02",
       "ts": "2026-11-29T18:01:58.399078",
       "collage": "collages/collage_1795971718209144.webp"
+    },
+    {
+      "text": "17è partit oficial per a Adeyemi amb el Barça. Supera Forns (1908-1913), Surroca (1921-1926), Pagès (1934-1936), Argemí (1935-1940), Badenes (1946-1949), Moll (1954-1956), García Castany (1968-1971), Fontàs (2008-2013) i Vitor Roque (2023-2024). Empata amb Martínez (1915-1922), Lecuona (1934-1935), Herrerita (1939-1940), Homedes (1939-1940), Aloy (1950-1954), Estrems (1956-1960) i Gordon (2026-2027) en el ➡️ 448è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "18:02",
+      "ts": "2026-11-29T18:02:36.322222",
+      "collage": "collages/collage_1795971755783787.webp"
     }
   ],
   "baseline": {
@@ -8637,7 +8644,7 @@
       },
       "Karim-David Adeyemi": {
         "alias": "Adeyemi",
-        "pj": 16,
+        "pj": 17,
         "g": 4,
         "inici": "2026",
         "final": "2027"
@@ -15107,7 +15114,7 @@
       },
       "Karim-David Adeyemi": {
         "alias": "Adeyemi",
-        "pj": 13,
+        "pj": 14,
         "g": 2,
         "inici": "2026",
         "final": "2027"
@@ -25318,5 +25325,5 @@
     "kickoff_ts": 1795965487
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "18:02:02"
+  "ultima_actualitzacio": "18:02:39"
 }
