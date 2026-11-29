@@ -5397,6 +5397,13 @@
       "hora": "17:38",
       "ts": "2026-11-29T17:36:33.301192",
       "collage": "collages/collage_1795970193079281.webp"
+    },
+    {
+      "text": "107è partit oficial per a Christensen amb el Barça. Supera Coutinho (2017-2022). Empata amb Giovanni (1996-1999) en el ➡️ 174è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "17:44",
+      "ts": "2026-11-29T17:44:36.286030",
+      "collage": "collages/collage_1795970675830146.webp"
     }
   ],
   "baseline": {
@@ -5970,7 +5977,7 @@
       },
       "Jules Olivier Koundé": {
         "alias": "Koundé",
-        "pj": 197,
+        "pj": 198,
         "g": 11,
         "inici": "2022",
         "final": "2027"
@@ -6628,7 +6635,7 @@
       },
       "Andreas Bødtker Christensen": {
         "alias": "Christensen",
-        "pj": 106,
+        "pj": 107,
         "g": 5,
         "inici": "2022",
         "final": "2027"
@@ -12622,7 +12629,7 @@
       },
       "Jules Olivier Koundé": {
         "alias": "Koundé",
-        "pj": 133,
+        "pj": 134,
         "g": 6,
         "inici": "2022",
         "final": "2027"
@@ -13119,7 +13126,7 @@
       },
       "Andreas Bødtker Christensen": {
         "alias": "Christensen",
-        "pj": 78,
+        "pj": 79,
         "g": 3,
         "inici": "2022",
         "final": "2027"
@@ -25276,5 +25283,5 @@
     "kickoff_ts": 1795965487
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "17:38:59"
+  "ultima_actualitzacio": "17:44:39"
 }
