@@ -5173,6 +5173,13 @@
       "tipus": "prioritaria",
       "hora": "20:37",
       "ts": "2026-11-25T20:37:20.270903"
+    },
+    {
+      "text": "62è partit oficial per a Joan Garcia amb el Barça. Supera Marcos Aurelio (1948-1951), Krankl (1978-1981) i Bogarde (1997-2000). Empata amb Sastre (1926-1932) i Navarro (1946-1956) en el ➡️ 257è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "15:47",
+      "ts": "2026-11-29T15:47:49.948653",
+      "collage": "collages/collage_1795963669463827.webp"
     }
   ],
   "baseline": {
@@ -5746,7 +5753,7 @@
       },
       "Jules Olivier Koundé": {
         "alias": "Koundé",
-        "pj": 198,
+        "pj": 197,
         "g": 11,
         "inici": "2022",
         "final": "2027"
@@ -5893,7 +5900,7 @@
       },
       "Eric Garcia Martret": {
         "alias": "Eric Garcia",
-        "pj": 177,
+        "pj": 178,
         "g": 8,
         "inici": "2021",
         "final": "2027"
@@ -5914,7 +5921,7 @@
       },
       "Pablo Martín Páez Gavira": {
         "alias": "Gavi",
-        "pj": 177,
+        "pj": 176,
         "g": 10,
         "inici": "2021",
         "final": "2027"
@@ -5956,7 +5963,7 @@
       },
       "Alejandro Balde Martínez": {
         "alias": "Balde",
-        "pj": 174,
+        "pj": 173,
         "g": 3,
         "inici": "2021",
         "final": "2027"
@@ -5977,7 +5984,7 @@
       },
       "Lamine Yamal Nasraoui Ebana": {
         "alias": "Lamine Yamal",
-        "pj": 168,
+        "pj": 169,
         "g": 62,
         "inici": "2022",
         "final": "2027"
@@ -6068,7 +6075,7 @@
       },
       "Fermín López Marín": {
         "alias": "Fermín",
-        "pj": 153,
+        "pj": 152,
         "g": 41,
         "inici": "2023",
         "final": "2027"
@@ -6152,7 +6159,7 @@
       },
       "Pau Cubarsí Paredes": {
         "alias": "Cubarsí",
-        "pj": 141,
+        "pj": 142,
         "g": 2,
         "inici": "2023",
         "final": "2027"
@@ -8365,14 +8372,14 @@
       "Anthony Michael Gordon": {
         "alias": "Gordon",
         "pj": 17,
-        "g": 5,
+        "g": 3,
         "inici": "2026",
         "final": "2027"
       },
       "Karim-David Adeyemi": {
         "alias": "Adeyemi",
-        "pj": 17,
-        "g": 5,
+        "pj": 16,
+        "g": 4,
         "inici": "2026",
         "final": "2027"
       },
@@ -8791,8 +8798,8 @@
       },
       "Gabriel Fernando de Jesus": {
         "alias": "Gabriel Jesus",
-        "pj": 11,
-        "g": 5,
+        "pj": 10,
+        "g": 4,
         "inici": "2026",
         "final": "2027"
       },
@@ -9750,7 +9757,7 @@
       },
       "Brian Fariñas Pérez": {
         "alias": "Fariñas",
-        "pj": 4,
+        "pj": 3,
         "g": 0,
         "inici": "2026",
         "final": "2027"
@@ -11220,7 +11227,7 @@
       },
       "Àlex Campos Camí": {
         "alias": "Campos",
-        "pj": 1,
+        "pj": 0,
         "g": 0,
         "inici": "2026",
         "final": "2027"
@@ -12013,7 +12020,7 @@
       },
       "Frenkie de Jong": {
         "alias": "De Jong",
-        "pj": 206,
+        "pj": 207,
         "g": 15,
         "inici": "2019",
         "final": "2027"
@@ -12146,7 +12153,7 @@
       },
       "Pedro González López": {
         "alias": "Pedri",
-        "pj": 178,
+        "pj": 179,
         "g": 23,
         "inici": "2020",
         "final": "2027"
@@ -12391,7 +12398,7 @@
       },
       "Raphael Dias Belloli": {
         "alias": "Raphinha",
-        "pj": 134,
+        "pj": 135,
         "g": 59,
         "inici": "2022",
         "final": "2027"
@@ -12447,7 +12454,7 @@
       },
       "Eric Garcia Martret": {
         "alias": "Eric Garcia",
-        "pj": 125,
+        "pj": 126,
         "g": 5,
         "inici": "2021",
         "final": "2027"
@@ -12573,7 +12580,7 @@
       },
       "Lamine Yamal Nasraoui Ebana": {
         "alias": "Lamine Yamal",
-        "pj": 114,
+        "pj": 115,
         "g": 40,
         "inici": "2022",
         "final": "2027"
@@ -12720,7 +12727,7 @@
       },
       "Pau Cubarsí Paredes": {
         "alias": "Cubarsí",
-        "pj": 94,
+        "pj": 95,
         "g": 1,
         "inici": "2023",
         "final": "2027"
@@ -12979,7 +12986,7 @@
       },
       "Gerard Martín Langreo": {
         "alias": "Gerard Martín",
-        "pj": 72,
+        "pj": 73,
         "g": 2,
         "inici": "2024",
         "final": "2027"
@@ -13056,7 +13063,7 @@
       },
       "Daniel Olmo Carvajal": {
         "alias": "Dani Olmo",
-        "pj": 68,
+        "pj": 69,
         "g": 18,
         "inici": "2024",
         "final": "2027"
@@ -13217,7 +13224,7 @@
       },
       "João Pedro Cavaco Cancelo": {
         "alias": "João Cancelo",
-        "pj": 58,
+        "pj": 59,
         "g": 5,
         "inici": "2023",
         "final": "2027"
@@ -13574,7 +13581,7 @@
       },
       "Joan Garcia Pons": {
         "alias": "Joan Garcia",
-        "pj": 42,
+        "pj": 43,
         "g": 0,
         "inici": "2025",
         "final": "2027"
@@ -14932,7 +14939,7 @@
       },
       "Anthony Michael Gordon": {
         "alias": "Gordon",
-        "pj": 12,
+        "pj": 13,
         "g": 2,
         "inici": "2026",
         "final": "2027"
@@ -17818,7 +17825,7 @@
       },
       "Frenkie de Jong": {
         "alias": "De Jong",
-        "pj": 54,
+        "pj": 53,
         "g": 0,
         "inici": "2019",
         "final": "2027"
@@ -17846,7 +17853,7 @@
       },
       "Pedro González López": {
         "alias": "Pedri",
-        "pj": 48,
+        "pj": 47,
         "g": 1,
         "inici": "2020",
         "final": "2027"
@@ -17944,14 +17951,14 @@
       },
       "Jules Olivier Koundé": {
         "alias": "Koundé",
-        "pj": 37,
+        "pj": 36,
         "g": 2,
         "inici": "2022",
         "final": "2027"
       },
       "Raphael Dias Belloli": {
         "alias": "Raphinha",
-        "pj": 37,
+        "pj": 36,
         "g": 23,
         "inici": "2022",
         "final": "2027"
@@ -18007,7 +18014,7 @@
       },
       "Fermín López Marín": {
         "alias": "Fermín",
-        "pj": 35,
+        "pj": 34,
         "g": 10,
         "inici": "2023",
         "final": "2027"
@@ -18035,7 +18042,7 @@
       },
       "Alejandro Balde Martínez": {
         "alias": "Balde",
-        "pj": 33,
+        "pj": 32,
         "g": 0,
         "inici": "2021",
         "final": "2027"
@@ -18063,7 +18070,7 @@
       },
       "Pablo Martín Páez Gavira": {
         "alias": "Gavi",
-        "pj": 31,
+        "pj": 30,
         "g": 1,
         "inici": "2021",
         "final": "2027"
@@ -18210,7 +18217,7 @@
       },
       "Gerard Martín Langreo": {
         "alias": "Gerard Martín",
-        "pj": 24,
+        "pj": 23,
         "g": 0,
         "inici": "2024",
         "final": "2027"
@@ -18245,7 +18252,7 @@
       },
       "Daniel Olmo Carvajal": {
         "alias": "Dani Olmo",
-        "pj": 23,
+        "pj": 22,
         "g": 3,
         "inici": "2024",
         "final": "2027"
@@ -18343,7 +18350,7 @@
       },
       "João Pedro Cavaco Cancelo": {
         "alias": "João Cancelo",
-        "pj": 19,
+        "pj": 18,
         "g": 3,
         "inici": "2023",
         "final": "2027"
@@ -18518,7 +18525,7 @@
       },
       "Joan Garcia Pons": {
         "alias": "Joan Garcia",
-        "pj": 14,
+        "pj": 13,
         "g": 0,
         "inici": "2025",
         "final": "2027"
@@ -19365,8 +19372,8 @@
       },
       "Anthony Michael Gordon": {
         "alias": "Gordon",
-        "pj": 5,
-        "g": 3,
+        "pj": 4,
+        "g": 1,
         "inici": "2026",
         "final": "2027"
       },
@@ -19526,15 +19533,15 @@
       },
       "Gabriel Fernando de Jesus": {
         "alias": "Gabriel Jesus",
-        "pj": 4,
-        "g": 2,
+        "pj": 3,
+        "g": 1,
         "inici": "2026",
         "final": "2027"
       },
       "Karim-David Adeyemi": {
         "alias": "Adeyemi",
-        "pj": 4,
-        "g": 3,
+        "pj": 3,
+        "g": 2,
         "inici": "2026",
         "final": "2027"
       },
@@ -19932,7 +19939,7 @@
       },
       "Brian Fariñas Pérez": {
         "alias": "Fariñas",
-        "pj": 2,
+        "pj": 1,
         "g": 0,
         "inici": "2026",
         "final": "2027"
@@ -20303,7 +20310,7 @@
       },
       "Àlex Campos Camí": {
         "alias": "Campos",
-        "pj": 1,
+        "pj": 0,
         "g": 0,
         "inici": "2026",
         "final": "2027"
@@ -25047,10 +25054,10 @@
   "match_status": "U",
   "match_rival": "Deportivo De La Coruna",
   "proper_partit": {
-    "descripcio": "Lliga · Barça - Deportivo De La Coruna",
-    "compte_enrere": "3d 19h 36m 55s",
+    "descripcio": "Lliga · Deportivo De La Coruna - Barça",
+    "compte_enrere": "0d 0h 29m 26s",
     "kickoff_ts": 1795965300
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:37:23"
+  "ultima_actualitzacio": "15:47:53"
 }
