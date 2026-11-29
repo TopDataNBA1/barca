@@ -5320,6 +5320,13 @@
       "hora": "16:07",
       "ts": "2026-11-29T15:47:55.592890",
       "collage": "collages/collage_1795963675089069.webp"
+    },
+    {
+      "text": "135è partit de Lliga per a Raphinha amb el Barça. Supera Pereda (1961-1969) i Lewandowski (2022-2026) i ara ocupa el ➡️ 93è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "16:08",
+      "ts": "2026-11-29T15:47:55.592890",
+      "collage": "collages/collage_1795963675382959.webp"
     }
   ],
   "baseline": {
@@ -25195,9 +25202,9 @@
   "match_rival": "Deportivo De La Coruna",
   "proper_partit": {
     "descripcio": "Lliga · Deportivo De La Coruna - Barça",
-    "compte_enrere": "0d 0h 7m 21s",
+    "compte_enrere": "0d 0h 6m 7s",
     "kickoff_ts": 1795965299
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "16:07:55"
+  "ultima_actualitzacio": "16:08:55"
 }
