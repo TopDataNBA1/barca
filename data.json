@@ -5306,6 +5306,13 @@
       "hora": "16:05",
       "ts": "2026-11-29T15:47:54.958112",
       "collage": "collages/collage_1795963674538227.webp"
+    },
+    {
+      "text": "115è partit de Lliga per a Lamine Yamal amb el Barça. Supera Evaristo (1957-1962) i Adriano (2010-2016). Empata amb Nogués (1930-1942) en el ➡️ 118è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "16:06",
+      "ts": "2026-11-29T15:47:54.958112",
+      "collage": "collages/collage_1795963674786162.webp"
     }
   ],
   "baseline": {
@@ -25181,9 +25188,9 @@
   "match_rival": "Deportivo De La Coruna",
   "proper_partit": {
     "descripcio": "Lliga · Deportivo De La Coruna - Barça",
-    "compte_enrere": "0d 0h 9m 12s",
-    "kickoff_ts": 1795965300
+    "compte_enrere": "0d 0h 7m 58s",
+    "kickoff_ts": 1795965299
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "16:05:55"
+  "ultima_actualitzacio": "16:06:55"
 }
