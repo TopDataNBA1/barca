@@ -5327,6 +5327,20 @@
       "hora": "16:08",
       "ts": "2026-11-29T15:47:55.592890",
       "collage": "collages/collage_1795963675382959.webp"
+    },
+    {
+      "text": "⚽ 63è gol de Lamine Yamal amb el Barça. Supera Marcial (1969-1977) i ara ocupa el ➡️ 44è lloc històric del club.",
+      "tipus": "prioritaria",
+      "hora": "16:20",
+      "ts": "2026-11-29T16:20:35.873538",
+      "collage": "collages/collage_1795965635394659.webp"
+    },
+    {
+      "text": "⚽ 41è gol de Lamine Yamal a la Lliga amb el Barça. Empata amb Kocsis (1958-1966) i Ferran Torres (2021-2026) en el ➡️ 45è lloc històric del club a la Lliga.",
+      "tipus": "prioritaria",
+      "hora": "16:20",
+      "ts": "2026-11-29T16:20:35.873538",
+      "collage": "collages/collage_1795965635704557.webp"
     }
   ],
   "baseline": {
@@ -6132,7 +6146,7 @@
       "Lamine Yamal Nasraoui Ebana": {
         "alias": "Lamine Yamal",
         "pj": 169,
-        "g": 62,
+        "g": 63,
         "inici": "2022",
         "final": "2027"
       },
@@ -12728,7 +12742,7 @@
       "Lamine Yamal Nasraoui Ebana": {
         "alias": "Lamine Yamal",
         "pj": 115,
-        "g": 40,
+        "g": 41,
         "inici": "2022",
         "final": "2027"
       },
@@ -25206,5 +25220,5 @@
     "kickoff_ts": 1795965487
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "16:08:55"
+  "ultima_actualitzacio": "16:20:38"
 }
