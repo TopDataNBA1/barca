@@ -5222,6 +5222,13 @@
       "hora": "15:53",
       "ts": "2026-11-29T15:47:51.573133",
       "collage": "collages/collage_1795963671092288.webp"
+    },
+    {
+      "text": "59è partit de Lliga per a João Cancelo amb el Barça. Supera Vantolrà (1933-1936), Benito (1939-1946), Sotil (1973-1977) i Zambrotta (2006-2008). Empata amb López Rekarte (1988-1991), Bartra (2009-2016) i Tello (2011-2014) en el ➡️ 206è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "15:54",
+      "ts": "2026-11-29T15:47:51.573133",
+      "collage": "collages/collage_1795963671354222.webp"
     }
   ],
   "baseline": {
@@ -25097,9 +25104,9 @@
   "match_rival": "Deportivo De La Coruna",
   "proper_partit": {
     "descripcio": "Lliga · Deportivo De La Coruna - Barça",
-    "compte_enrere": "0d 0h 20m 55s",
+    "compte_enrere": "0d 0h 19m 41s",
     "kickoff_ts": 1795965300
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "15:53:54"
+  "ultima_actualitzacio": "15:54:54"
 }
