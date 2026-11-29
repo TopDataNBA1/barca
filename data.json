@@ -5201,6 +5201,13 @@
       "hora": "15:50",
       "ts": "2026-11-29T15:47:50.463504",
       "collage": "collages/collage_1795963670288544.webp"
+    },
+    {
+      "text": "109è partit oficial per a Gerard Martín amb el Barça. Supera Samitier (1919-1932), Heredia (1974-1980) i Roger (1994-1999) i ara ocupa el ➡️ 170è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "15:51",
+      "ts": "2026-11-29T15:47:51.010315",
+      "collage": "collages/collage_1795963670542482.webp"
     }
   ],
   "baseline": {
@@ -25076,9 +25083,9 @@
   "match_rival": "Deportivo De La Coruna",
   "proper_partit": {
     "descripcio": "Lliga · Deportivo De La Coruna - Barça",
-    "compte_enrere": "0d 0h 24m 0s",
-    "kickoff_ts": 1795965300
+    "compte_enrere": "0d 0h 22m 45s",
+    "kickoff_ts": 1795965299
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "15:50:54"
+  "ultima_actualitzacio": "15:51:54"
 }
