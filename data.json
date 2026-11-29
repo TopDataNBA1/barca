@@ -5243,6 +5243,13 @@
       "hora": "15:56",
       "ts": "2026-11-29T15:47:52.111961",
       "collage": "collages/collage_1795963671912044.webp"
+    },
+    {
+      "text": "102è partit oficial per a Dani Olmo amb el Barça. Supera Celades (1995-1999) i Thiago Alcántara (2008-2013). Empata amb Brugué (1951-1960) i Griezmann (2019-2022) en el ➡️ 180è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "15:57",
+      "ts": "2026-11-29T15:47:52.699792",
+      "collage": "collages/collage_1795963672198935.webp"
     }
   ],
   "baseline": {
@@ -25118,9 +25125,9 @@
   "match_rival": "Deportivo De La Coruna",
   "proper_partit": {
     "descripcio": "Lliga · Deportivo De La Coruna - Barça",
-    "compte_enrere": "0d 0h 17m 50s",
+    "compte_enrere": "0d 0h 16m 36s",
     "kickoff_ts": 1795965300
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "15:56:54"
+  "ultima_actualitzacio": "15:57:54"
 }
