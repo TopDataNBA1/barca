@@ -5341,6 +5341,20 @@
       "hora": "16:20",
       "ts": "2026-11-29T16:20:35.873538",
       "collage": "collages/collage_1795965635704557.webp"
+    },
+    {
+      "text": "⚽ 22è gol de Dani Olmo amb el Barça. Supera Marcos Aurelio (1948-1951), Bosch (1951-1959), Gensana (1956-1966), Calderé (1983-1988) i Sonny Anderson (1997-1999). Empata amb Gracia (1939-1943), Navarro (1946-1956), Vila (1951-1954), Dani Alves (2008-2022), Keita (2008-2012) i Ibrahimović (2009-2011) en el ➡️ 108è lloc històric del club.",
+      "tipus": "prioritaria",
+      "hora": "16:39",
+      "ts": "2026-11-29T16:39:05.361290",
+      "collage": "collages/collage_1795966744843469.webp"
+    },
+    {
+      "text": "⚽ 19è gol de Dani Olmo a la Lliga amb el Barça. Supera Marcos Aurelio (1948-1951), Bosch (1951-1959), Czibor (1958-1961), Esteban Vigo (1977-1987) i Giovanni (1996-1999). Empata amb Navarro (1946-1956) i Giuly (2004-2007) en el ➡️ 89è lloc històric del club a la Lliga.",
+      "tipus": "prioritaria",
+      "hora": "16:39",
+      "ts": "2026-11-29T16:39:05.361290",
+      "collage": "collages/collage_1795966745138375.webp"
     }
   ],
   "baseline": {
@@ -6629,7 +6643,7 @@
       "Daniel Olmo Carvajal": {
         "alias": "Dani Olmo",
         "pj": 102,
-        "g": 21,
+        "g": 22,
         "inici": "2024",
         "final": "2027"
       },
@@ -13225,7 +13239,7 @@
       "Daniel Olmo Carvajal": {
         "alias": "Dani Olmo",
         "pj": 69,
-        "g": 18,
+        "g": 19,
         "inici": "2024",
         "final": "2027"
       },
@@ -25220,5 +25234,5 @@
     "kickoff_ts": 1795965487
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "16:20:38"
+  "ultima_actualitzacio": "16:39:07"
 }
