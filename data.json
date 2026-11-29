@@ -5418,6 +5418,13 @@
       "hora": "17:46",
       "ts": "2026-11-29T17:44:36.903496",
       "collage": "collages/collage_1795970676433034.webp"
+    },
+    {
+      "text": "134è partit de Lliga per a Koundé amb el Barça. Empata amb Pereda (1961-1969) i Lewandowski (2022-2026) en el ➡️ 93è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "17:47",
+      "ts": "2026-11-29T17:44:36.903496",
+      "collage": "collages/collage_1795970676728996.webp"
     }
   ],
   "baseline": {
@@ -25297,5 +25304,5 @@
     "kickoff_ts": 1795965487
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "17:46:40"
+  "ultima_actualitzacio": "17:47:40"
 }
