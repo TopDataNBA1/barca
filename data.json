@@ -5355,6 +5355,20 @@
       "hora": "16:39",
       "ts": "2026-11-29T16:39:05.361290",
       "collage": "collages/collage_1795966745138375.webp"
+    },
+    {
+      "text": "⚽ 95è gol de Raphinha amb el Barça. Supera Bakero (1988-1997) i ara ocupa el ➡️ 21è lloc històric del club.",
+      "tipus": "prioritaria",
+      "hora": "17:29",
+      "ts": "2026-11-29T17:29:43.773745",
+      "collage": "collages/collage_1795969783329878.webp"
+    },
+    {
+      "text": "⚽ 60è gol de Raphinha a la Lliga amb el Barça. Empata amb Luis Suárez (1953-1961) i Julio Salinas (1988-1994) en el ➡️ 26è lloc històric del club a la Lliga.",
+      "tipus": "prioritaria",
+      "hora": "17:29",
+      "ts": "2026-11-29T17:29:43.773745",
+      "collage": "collages/collage_1795969783587799.webp"
     }
   ],
   "baseline": {
@@ -5992,7 +6006,7 @@
       "Raphael Dias Belloli": {
         "alias": "Raphinha",
         "pj": 193,
-        "g": 94,
+        "g": 95,
         "inici": "2022",
         "final": "2027"
       },
@@ -12574,7 +12588,7 @@
       "Raphael Dias Belloli": {
         "alias": "Raphinha",
         "pj": 135,
-        "g": 59,
+        "g": 60,
         "inici": "2022",
         "final": "2027"
       },
@@ -25234,5 +25248,5 @@
     "kickoff_ts": 1795965487
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "16:39:07"
+  "ultima_actualitzacio": "17:29:47"
 }
