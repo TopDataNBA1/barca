@@ -5467,6 +5467,12 @@
       "hora": "18:10",
       "ts": "2026-11-29T18:10:40.923276",
       "collage": "collages/collage_1795972240735339.webp"
+    },
+    {
+      "text": "📋 29/11/2026 · LLIGA · DEPORTIVO DE LA CORUNA - BARÇA",
+      "tipus": "prioritaria",
+      "hora": "18:13",
+      "ts": "2026-11-29T18:13:57.296083"
     }
   ],
   "baseline": {
@@ -25338,7 +25344,7 @@
       }
     }
   },
-  "match_status": "L",
+  "match_status": "C",
   "match_rival": "Deportivo De La Coruna",
   "proper_partit": {
     "descripcio": "Lliga · Deportivo De La Coruna - Barça",
@@ -25346,5 +25352,5 @@
     "kickoff_ts": 1795965487
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "18:10:46"
+  "ultima_actualitzacio": "18:13:58"
 }
