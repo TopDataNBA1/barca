@@ -5278,6 +5278,20 @@
       "hora": "16:01",
       "ts": "2026-11-29T15:47:53.799435",
       "collage": "collages/collage_1795963673353584.webp"
+    },
+    {
+      "text": "179è partit de Lliga per a Pedri amb el Barça. Supera Abelardo (1994-2002). Empata amb Curta (1942-1953) en el ➡️ 58è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "16:02",
+      "ts": "2026-11-29T15:47:53.799435",
+      "collage": "collages/collage_1795963673615499.webp"
+    },
+    {
+      "text": "17è partit oficial per a Gordon amb el Barça. Supera Forns (1908-1913), Surroca (1921-1926), Pagès (1934-1936), Argemí (1935-1940), Badenes (1946-1949), Moll (1954-1956), García Castany (1968-1971), Fontàs (2008-2013), Vitor Roque (2023-2024) i Adeyemi (2026-2027). Empata amb Martínez (1915-1922), Lecuona (1934-1935), Herrerita (1939-1940), Homedes (1939-1940), Aloy (1950-1954) i Estrems (1956-1960) en el ➡️ 448è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "16:03",
+      "ts": "2026-11-29T15:47:54.486255",
+      "collage": "collages/collage_1795963673902445.webp"
     }
   ],
   "baseline": {
@@ -25153,9 +25167,9 @@
   "match_rival": "Deportivo De La Coruna",
   "proper_partit": {
     "descripcio": "Lliga · Deportivo De La Coruna - Barça",
-    "compte_enrere": "0d 0h 12m 17s",
+    "compte_enrere": "0d 0h 11m 40s",
     "kickoff_ts": 1795965300
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "16:01:55"
+  "ultima_actualitzacio": "16:03:55"
 }
