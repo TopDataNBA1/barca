@@ -5257,6 +5257,13 @@
       "hora": "15:58",
       "ts": "2026-11-29T15:47:52.699792",
       "collage": "collages/collage_1795963672494858.webp"
+    },
+    {
+      "text": "303è partit oficial per a De Jong amb el Barça. Supera Basora (1946-1958) i ara ocupa el ➡️ 38è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "15:59",
+      "ts": "2026-11-29T15:47:53.290586",
+      "collage": "collages/collage_1795963672764772.webp"
     }
   ],
   "baseline": {
@@ -25132,9 +25139,9 @@
   "match_rival": "Deportivo De La Coruna",
   "proper_partit": {
     "descripcio": "Lliga · Deportivo De La Coruna - Barça",
-    "compte_enrere": "0d 0h 15m 22s",
+    "compte_enrere": "0d 0h 14m 45s",
     "kickoff_ts": 1795965300
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "15:58:54"
+  "ultima_actualitzacio": "15:59:55"
 }
