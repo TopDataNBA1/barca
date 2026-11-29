@@ -5376,6 +5376,13 @@
       "hora": "17:35",
       "ts": "2026-11-29T17:35:55.316031",
       "collage": "collages/collage_1795970154862177.webp"
+    },
+    {
+      "text": "126è partit de Lliga per a Gavi amb el Barça. Supera Abidal (2007-2013). Empata amb Goikoetxea (1990-1994) i Eric Garcia (2021-2027) en el ➡️ 101è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "17:36",
+      "ts": "2026-11-29T17:35:55.316031",
+      "collage": "collages/collage_1795970155137088.webp"
     }
   ],
   "baseline": {
@@ -8714,7 +8721,7 @@
       },
       "Rodrigo Hernández Cascante": {
         "alias": "Rodri",
-        "pj": 14,
+        "pj": 15,
         "g": 1,
         "inici": "2026",
         "final": "2027"
@@ -15233,7 +15240,7 @@
       },
       "Rodrigo Hernández Cascante": {
         "alias": "Rodri",
-        "pj": 10,
+        "pj": 11,
         "g": 1,
         "inici": "2026",
         "final": "2027"
@@ -25255,5 +25262,5 @@
     "kickoff_ts": 1795965487
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "17:35:59"
+  "ultima_actualitzacio": "17:36:59"
 }
