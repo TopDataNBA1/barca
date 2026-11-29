@@ -5411,6 +5411,13 @@
       "hora": "17:45",
       "ts": "2026-11-29T17:44:36.286030",
       "collage": "collages/collage_1795970676088079.webp"
+    },
+    {
+      "text": "198è partit oficial per a Koundé amb el Barça. Supera Velasco (1942-1955) i ara ocupa el ➡️ 82è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "17:46",
+      "ts": "2026-11-29T17:44:36.903496",
+      "collage": "collages/collage_1795970676433034.webp"
     }
   ],
   "baseline": {
@@ -25290,5 +25297,5 @@
     "kickoff_ts": 1795965487
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "17:45:39"
+  "ultima_actualitzacio": "17:46:40"
 }
