@@ -5194,6 +5194,13 @@
       "hora": "15:49",
       "ts": "2026-11-29T15:47:50.463504",
       "collage": "collages/collage_1795963670028627.webp"
+    },
+    {
+      "text": "126è partit de Lliga per a Eric Garcia amb el Barça. Supera Abidal (2007-2013) i Gavi (2021-2027). Empata amb Goikoetxea (1990-1994) en el ➡️ 101è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "15:50",
+      "ts": "2026-11-29T15:47:50.463504",
+      "collage": "collages/collage_1795963670288544.webp"
     }
   ],
   "baseline": {
@@ -25069,9 +25076,9 @@
   "match_rival": "Deportivo De La Coruna",
   "proper_partit": {
     "descripcio": "Lliga · Deportivo De La Coruna - Barça",
-    "compte_enrere": "0d 0h 25m 13s",
-    "kickoff_ts": 1795965299
+    "compte_enrere": "0d 0h 24m 0s",
+    "kickoff_ts": 1795965300
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "15:49:53"
+  "ultima_actualitzacio": "15:50:54"
 }
