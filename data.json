@@ -5606,6 +5606,13 @@
       "hora": "20:41",
       "ts": "2026-12-02T20:23:14.049612",
       "collage": "collages/collage_1796239393440025.webp"
+    },
+    {
+      "text": "12è partit de Lliga per a Rodri amb el Barça. Supera Va (1940-1941), Virgós (1945-1950), López López (1984-1988), Toni Velamazán (1995-1996), Déhu (1999-2000) i Carles Pérez (2018-2020). Empata amb Munlloch (1935-1936), Torrent (1964-1968), Juanito (1968-1969), Romero (1970-1972), José Mari (1994-1995), Korneev (1994-1995), Chygrynskiy (2009-2010), Deulofeu (2010-2018), Adama (2013-2022), Neto (2019-2022), Abde (2021-2024) i Espart (2025-2027) en el ➡️ 447è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "20:42",
+      "ts": "2026-12-02T20:23:14.049612",
+      "collage": "collages/collage_1796239393821841.webp"
     }
   ],
   "baseline": {
@@ -25481,9 +25488,9 @@
   "match_rival": "Atletico Madrid",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Atletico Madrid",
-    "compte_enrere": "0d 0h 48m 52s",
+    "compte_enrere": "0d 0h 47m 38s",
     "kickoff_ts": 1796243400
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:41:09"
+  "ultima_actualitzacio": "20:42:09"
 }
