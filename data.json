@@ -5676,6 +5676,13 @@
       "hora": "23:12",
       "ts": "2026-12-02T23:12:56.167447",
       "collage": "collages/collage_1796249575136272.webp"
+    },
+    {
+      "text": "127è partit de Lliga per a Gavi amb el Barça. Supera Goikoetxea (1990-1994). Empata amb Oleguer (2001-2008), Dembélé (2017-2023) i Eric Garcia (2021-2027) en el ➡️ 99è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "23:13",
+      "ts": "2026-12-02T23:12:56.167447",
+      "collage": "collages/collage_1796249575975154.webp"
     }
   ],
   "baseline": {
@@ -25555,5 +25562,5 @@
     "kickoff_ts": 1796243647
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "23:12:59"
+  "ultima_actualitzacio": "23:13:59"
 }
