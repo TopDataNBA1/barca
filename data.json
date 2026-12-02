@@ -5599,6 +5599,13 @@
       "hora": "20:40",
       "ts": "2026-12-02T20:23:13.303510",
       "collage": "collages/collage_1796239393099638.webp"
+    },
+    {
+      "text": "16è partit oficial per a Rodri amb el Barça. Supera Vinyals (1915-1926), Saló (1930-1941), Valero (1943-1947), Florencio (1947-1949), Marañón (1960-1964), Nayim (1985-1988), José Mari (1994-1995), Toni Velamazán (1995-1996), Sorín (2002-2003) i Espart (2025-2027). Empata amb Forns (1908-1913), Surroca (1921-1926), Pagès (1934-1936), Argemí (1935-1940), Badenes (1946-1949), Moll (1954-1956), García Castany (1968-1971), Fontàs (2008-2013) i Vitor Roque (2023-2024) en el ➡️ 456è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "20:41",
+      "ts": "2026-12-02T20:23:14.049612",
+      "collage": "collages/collage_1796239393440025.webp"
     }
   ],
   "baseline": {
@@ -25474,9 +25481,9 @@
   "match_rival": "Atletico Madrid",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Atletico Madrid",
-    "compte_enrere": "0d 0h 50m 6s",
-    "kickoff_ts": 1796243399
+    "compte_enrere": "0d 0h 48m 52s",
+    "kickoff_ts": 1796243400
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:40:09"
+  "ultima_actualitzacio": "20:41:09"
 }
