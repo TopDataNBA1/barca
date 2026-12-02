@@ -5627,6 +5627,20 @@
       "hora": "20:44",
       "ts": "2026-12-02T20:23:14.622628",
       "collage": "collages/collage_1796239394447861.webp"
+    },
+    {
+      "text": "⚽ 98è gol de Raphinha amb el Barça. . Ocupa el ➡️ 21è lloc històric del club.",
+      "tipus": "prioritaria",
+      "hora": "22:00",
+      "ts": "2026-12-02T22:00:00.314103",
+      "collage": "collages/collage_1796245199870689.webp"
+    },
+    {
+      "text": "⚽ 63è gol de Raphinha a la Lliga amb el Barça. Empata amb Schuster (1980-1988) i Begiristain (1988-1995) en el ➡️ 22è lloc històric del club a la Lliga.",
+      "tipus": "prioritaria",
+      "hora": "22:00",
+      "ts": "2026-12-02T22:00:00.314103",
+      "collage": "collages/collage_1796245200101179.webp"
     }
   ],
   "baseline": {
@@ -6257,7 +6271,7 @@
       "Raphael Dias Belloli": {
         "alias": "Raphinha",
         "pj": 194,
-        "g": 97,
+        "g": 98,
         "inici": "2022",
         "final": "2027"
       },
@@ -12832,7 +12846,7 @@
       "Raphael Dias Belloli": {
         "alias": "Raphinha",
         "pj": 136,
-        "g": 62,
+        "g": 63,
         "inici": "2022",
         "final": "2027"
       },
@@ -25506,5 +25520,5 @@
     "kickoff_ts": 1796243647
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:44:10"
+  "ultima_actualitzacio": "22:00:02"
 }
