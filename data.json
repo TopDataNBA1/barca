@@ -5690,6 +5690,13 @@
       "hora": "23:14",
       "ts": "2026-12-02T23:12:56.800644",
       "collage": "collages/collage_1796249576319982.webp"
+    },
+    {
+      "text": "80è partit de Lliga per a Christensen amb el Barça. Supera Busquets (1990-1999). Empata amb Henry (2007-2010) en el ➡️ 164è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "23:15",
+      "ts": "2026-12-02T23:12:56.800644",
+      "collage": "collages/collage_1796249576609504.webp"
     }
   ],
   "baseline": {
@@ -25569,5 +25576,5 @@
     "kickoff_ts": 1796243647
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "23:14:59"
+  "ultima_actualitzacio": "23:15:59"
 }
