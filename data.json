@@ -5571,6 +5571,13 @@
       "hora": "20:36",
       "ts": "2026-12-02T20:23:12.278936",
       "collage": "collages/collage_1796239392073034.webp"
+    },
+    {
+      "text": "170è partit oficial per a Lamine Yamal amb el Barça. Empata amb Moratalla (1981-1988) en el ➡️ 114è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "20:37",
+      "ts": "2026-12-02T20:23:12.774745",
+      "collage": "collages/collage_1796239392343929.webp"
     }
   ],
   "baseline": {
@@ -25446,9 +25453,9 @@
   "match_rival": "Atletico Madrid",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Atletico Madrid",
-    "compte_enrere": "0d 0h 53m 11s",
-    "kickoff_ts": 1796243400
+    "compte_enrere": "0d 0h 51m 57s",
+    "kickoff_ts": 1796243399
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:36:09"
+  "ultima_actualitzacio": "20:37:09"
 }
