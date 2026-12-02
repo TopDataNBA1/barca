@@ -5515,6 +5515,13 @@
       "hora": "20:28",
       "ts": "2026-12-02T20:23:09.705710",
       "collage": "collages/collage_1796239389496811.webp"
+    },
+    {
+      "text": "199è partit oficial per a Koundé amb el Barça. Empata amb Gensana (1956-1966) i Eto'o (2004-2009) en el ➡️ 80è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "20:29",
+      "ts": "2026-12-02T20:23:10.339414",
+      "collage": "collages/collage_1796239389790668.webp"
     }
   ],
   "baseline": {
@@ -25390,9 +25397,9 @@
   "match_rival": "Atletico Madrid",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Atletico Madrid",
-    "compte_enrere": "0d 1h 1m 49s",
+    "compte_enrere": "0d 1h 0m 35s",
     "kickoff_ts": 1796243400
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:28:08"
+  "ultima_actualitzacio": "20:29:08"
 }
