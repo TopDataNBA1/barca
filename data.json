@@ -5704,6 +5704,13 @@
       "hora": "23:19",
       "ts": "2026-12-02T23:19:10.201119",
       "collage": "collages/collage_1796249949763955.webp"
+    },
+    {
+      "text": "60è partit de Lliga per a João Cancelo amb el Barça. Supera López Rekarte (1988-1991), Bartra (2009-2016) i Tello (2011-2014). Empata amb Arocha (1928-1933) en el ➡️ 205è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "23:20",
+      "ts": "2026-12-02T23:19:10.201119",
+      "collage": "collages/collage_1796249950014965.webp"
     }
   ],
   "baseline": {
@@ -25583,5 +25590,5 @@
     "kickoff_ts": 1796243647
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "23:19:15"
+  "ultima_actualitzacio": "23:20:15"
 }
