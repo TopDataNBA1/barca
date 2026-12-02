@@ -5592,6 +5592,13 @@
       "hora": "20:39",
       "ts": "2026-12-02T20:23:13.303510",
       "collage": "collages/collage_1796239392840727.webp"
+    },
+    {
+      "text": "180è partit de Lliga per a Pedri amb el Barça. Supera Curta (1942-1953) i ara ocupa el ➡️ 58è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "20:40",
+      "ts": "2026-12-02T20:23:13.303510",
+      "collage": "collages/collage_1796239393099638.webp"
     }
   ],
   "baseline": {
@@ -25467,9 +25474,9 @@
   "match_rival": "Atletico Madrid",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Atletico Madrid",
-    "compte_enrere": "0d 0h 51m 20s",
+    "compte_enrere": "0d 0h 50m 6s",
     "kickoff_ts": 1796243399
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:39:09"
+  "ultima_actualitzacio": "20:40:09"
 }
