@@ -5683,6 +5683,13 @@
       "hora": "23:13",
       "ts": "2026-12-02T23:12:56.167447",
       "collage": "collages/collage_1796249575975154.webp"
+    },
+    {
+      "text": "108è partit oficial per a Christensen amb el Barça. Supera Giovanni (1996-1999). Empata amb Samitier (1919-1932), Heredia (1974-1980) i Roger (1994-1999) en el ➡️ 171è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "23:14",
+      "ts": "2026-12-02T23:12:56.800644",
+      "collage": "collages/collage_1796249576319982.webp"
     }
   ],
   "baseline": {
@@ -25562,5 +25569,5 @@
     "kickoff_ts": 1796243647
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "23:13:59"
+  "ultima_actualitzacio": "23:14:59"
 }
