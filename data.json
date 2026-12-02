@@ -5480,6 +5480,27 @@
       "hora": "20:23",
       "ts": "2026-12-02T20:23:07.852188",
       "collage": "collages/collage_1796239387309589.webp"
+    },
+    {
+      "text": "44è partit de Lliga per a Joan Garcia amb el Barça. Supera Alcoriza (1931-1935) i Juanito (1971-1975). Empata amb Fortes (1975-1979), Couto (1996-1998) i Braithwaite (2019-2022) en el ➡️ 258è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "20:24",
+      "ts": "2026-12-02T20:23:07.852188",
+      "collage": "collages/collage_1796239387617438.webp"
+    },
+    {
+      "text": "179è partit oficial per a Eric Garcia amb el Barça. Supera Benítez (1961-1968). Empata amb Urbano (1982-1992) en el ➡️ 101è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "20:25",
+      "ts": "2026-12-02T20:23:09.109002",
+      "collage": "collages/collage_1796239387956137.webp"
+    },
+    {
+      "text": "127è partit de Lliga per a Eric Garcia amb el Barça. Supera Goikoetxea (1990-1994) i Gavi (2021-2027). Empata amb Oleguer (2001-2008) i Dembélé (2017-2023) en el ➡️ 99è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "20:26",
+      "ts": "2026-12-02T20:23:09.109002",
+      "collage": "collages/collage_1796239388900648.webp"
     }
   ],
   "baseline": {
@@ -25355,9 +25376,9 @@
   "match_rival": "Atletico Madrid",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Atletico Madrid",
-    "compte_enrere": "0d 1h 6m 9s",
-    "kickoff_ts": 1796243400
+    "compte_enrere": "0d 1h 4m 18s",
+    "kickoff_ts": 1796243401
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:23:08"
+  "ultima_actualitzacio": "20:26:08"
 }
