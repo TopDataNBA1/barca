@@ -5536,6 +5536,13 @@
       "hora": "20:31",
       "ts": "2026-12-02T20:23:10.880183",
       "collage": "collages/collage_1796239390424395.webp"
+    },
+    {
+      "text": "96è partit de Lliga per a Cubarsí amb el Barça. Supera Hesp (1997-2000). Empata amb Motta (2001-2007) i Fàbregas (2011-2014) en el ➡️ 139è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "20:32",
+      "ts": "2026-12-02T20:23:10.880183",
+      "collage": "collages/collage_1796239390692269.webp"
     }
   ],
   "baseline": {
@@ -25411,9 +25418,9 @@
   "match_rival": "Atletico Madrid",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Atletico Madrid",
-    "compte_enrere": "0d 0h 58m 44s",
+    "compte_enrere": "0d 0h 57m 30s",
     "kickoff_ts": 1796243400
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:31:08"
+  "ultima_actualitzacio": "20:32:08"
 }
