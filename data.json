@@ -5697,6 +5697,13 @@
       "hora": "23:15",
       "ts": "2026-12-02T23:12:56.800644",
       "collage": "collages/collage_1796249576609504.webp"
+    },
+    {
+      "text": "81è partit oficial per a João Cancelo amb el Barça. Supera Muller (1965-1968). Empata amb Martí (1923-1933) i Landaburu (1979-1982) en el ➡️ 220è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "23:19",
+      "ts": "2026-12-02T23:19:10.201119",
+      "collage": "collages/collage_1796249949763955.webp"
     }
   ],
   "baseline": {
@@ -7250,7 +7257,7 @@
       },
       "João Pedro Cavaco Cancelo": {
         "alias": "João Cancelo",
-        "pj": 80,
+        "pj": 81,
         "g": 8,
         "inici": "2023",
         "final": "2027"
@@ -9315,7 +9322,7 @@
       },
       "Gabriel Fernando de Jesus": {
         "alias": "Gabriel Jesus",
-        "pj": 10,
+        "pj": 11,
         "g": 4,
         "inici": "2026",
         "final": "2027"
@@ -13713,7 +13720,7 @@
       },
       "João Pedro Cavaco Cancelo": {
         "alias": "João Cancelo",
-        "pj": 59,
+        "pj": 60,
         "g": 5,
         "inici": "2023",
         "final": "2027"
@@ -15897,7 +15904,7 @@
       },
       "Gabriel Fernando de Jesus": {
         "alias": "Gabriel Jesus",
-        "pj": 7,
+        "pj": 8,
         "g": 3,
         "inici": "2026",
         "final": "2027"
@@ -25576,5 +25583,5 @@
     "kickoff_ts": 1796243647
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "23:15:59"
+  "ultima_actualitzacio": "23:19:15"
 }
