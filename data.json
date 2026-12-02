@@ -5473,6 +5473,13 @@
       "tipus": "prioritaria",
       "hora": "18:13",
       "ts": "2026-11-29T18:13:57.296083"
+    },
+    {
+      "text": "63è partit oficial per a Joan Garcia amb el Barça. Supera Sastre (1926-1932) i Navarro (1946-1956). Empata amb Albaladejo (1974-1981) en el ➡️ 256è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "20:23",
+      "ts": "2026-12-02T20:23:07.852188",
+      "collage": "collages/collage_1796239387309589.webp"
     }
   ],
   "baseline": {
@@ -5836,7 +5843,7 @@
       },
       "Pedro González López": {
         "alias": "Pedri",
-        "pj": 263,
+        "pj": 264,
         "g": 29,
         "inici": "2020",
         "final": "2027"
@@ -6046,7 +6053,7 @@
       },
       "Jules Olivier Koundé": {
         "alias": "Koundé",
-        "pj": 198,
+        "pj": 199,
         "g": 11,
         "inici": "2022",
         "final": "2027"
@@ -6102,7 +6109,7 @@
       },
       "Raphael Dias Belloli": {
         "alias": "Raphinha",
-        "pj": 193,
+        "pj": 194,
         "g": 97,
         "inici": "2022",
         "final": "2027"
@@ -6186,7 +6193,7 @@
       },
       "Eric Garcia Martret": {
         "alias": "Eric Garcia",
-        "pj": 178,
+        "pj": 179,
         "g": 8,
         "inici": "2021",
         "final": "2027"
@@ -6277,7 +6284,7 @@
       },
       "Lamine Yamal Nasraoui Ebana": {
         "alias": "Lamine Yamal",
-        "pj": 169,
+        "pj": 170,
         "g": 63,
         "inici": "2022",
         "final": "2027"
@@ -6438,7 +6445,7 @@
       },
       "Pau Cubarsí Paredes": {
         "alias": "Cubarsí",
-        "pj": 142,
+        "pj": 143,
         "g": 2,
         "inici": "2023",
         "final": "2027"
@@ -6662,7 +6669,7 @@
       },
       "Gerard Martín Langreo": {
         "alias": "Gerard Martín",
-        "pj": 109,
+        "pj": 110,
         "g": 2,
         "inici": "2024",
         "final": "2027"
@@ -6739,7 +6746,7 @@
       },
       "Daniel Olmo Carvajal": {
         "alias": "Dani Olmo",
-        "pj": 102,
+        "pj": 103,
         "g": 22,
         "inici": "2024",
         "final": "2027"
@@ -7271,7 +7278,7 @@
       },
       "Joan Garcia Pons": {
         "alias": "Joan Garcia",
-        "pj": 62,
+        "pj": 63,
         "g": 0,
         "inici": "2025",
         "final": "2027"
@@ -8608,7 +8615,7 @@
       },
       "Anthony Michael Gordon": {
         "alias": "Gordon",
-        "pj": 17,
+        "pj": 18,
         "g": 3,
         "inici": "2026",
         "final": "2027"
@@ -8741,7 +8748,7 @@
       },
       "Rodrigo Hernández Cascante": {
         "alias": "Rodri",
-        "pj": 15,
+        "pj": 16,
         "g": 1,
         "inici": "2026",
         "final": "2027"
@@ -12439,7 +12446,7 @@
       },
       "Pedro González López": {
         "alias": "Pedri",
-        "pj": 179,
+        "pj": 180,
         "g": 23,
         "inici": "2020",
         "final": "2027"
@@ -12677,7 +12684,7 @@
       },
       "Raphael Dias Belloli": {
         "alias": "Raphinha",
-        "pj": 135,
+        "pj": 136,
         "g": 62,
         "inici": "2022",
         "final": "2027"
@@ -12691,7 +12698,7 @@
       },
       "Jules Olivier Koundé": {
         "alias": "Koundé",
-        "pj": 134,
+        "pj": 135,
         "g": 6,
         "inici": "2022",
         "final": "2027"
@@ -12740,7 +12747,7 @@
       },
       "Eric Garcia Martret": {
         "alias": "Eric Garcia",
-        "pj": 126,
+        "pj": 127,
         "g": 5,
         "inici": "2021",
         "final": "2027"
@@ -12859,7 +12866,7 @@
       },
       "Lamine Yamal Nasraoui Ebana": {
         "alias": "Lamine Yamal",
-        "pj": 115,
+        "pj": 116,
         "g": 41,
         "inici": "2022",
         "final": "2027"
@@ -13020,7 +13027,7 @@
       },
       "Pau Cubarsí Paredes": {
         "alias": "Cubarsí",
-        "pj": 95,
+        "pj": 96,
         "g": 1,
         "inici": "2023",
         "final": "2027"
@@ -13265,7 +13272,7 @@
       },
       "Gerard Martín Langreo": {
         "alias": "Gerard Martín",
-        "pj": 73,
+        "pj": 74,
         "g": 2,
         "inici": "2024",
         "final": "2027"
@@ -13328,7 +13335,7 @@
       },
       "Daniel Olmo Carvajal": {
         "alias": "Dani Olmo",
-        "pj": 69,
+        "pj": 70,
         "g": 19,
         "inici": "2024",
         "final": "2027"
@@ -13867,7 +13874,7 @@
       },
       "Joan Garcia Pons": {
         "alias": "Joan Garcia",
-        "pj": 43,
+        "pj": 44,
         "g": 0,
         "inici": "2025",
         "final": "2027"
@@ -15148,7 +15155,7 @@
       },
       "Anthony Michael Gordon": {
         "alias": "Gordon",
-        "pj": 13,
+        "pj": 14,
         "g": 2,
         "inici": "2026",
         "final": "2027"
@@ -15281,7 +15288,7 @@
       },
       "Rodrigo Hernández Cascante": {
         "alias": "Rodri",
-        "pj": 11,
+        "pj": 12,
         "g": 1,
         "inici": "2026",
         "final": "2027"
@@ -25348,9 +25355,9 @@
   "match_rival": "Atletico Madrid",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Atletico Madrid",
-    "compte_enrere": "0d 1h 7m 30s",
+    "compte_enrere": "0d 1h 6m 9s",
     "kickoff_ts": 1796243400
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "18:13:58"
+  "ultima_actualitzacio": "20:23:08"
 }
