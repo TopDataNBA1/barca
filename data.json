@@ -5613,6 +5613,13 @@
       "hora": "20:42",
       "ts": "2026-12-02T20:23:14.049612",
       "collage": "collages/collage_1796239393821841.webp"
+    },
+    {
+      "text": "194è partit oficial per a Raphinha amb el Barça. Supera Abidal (2007-2013) i Lewandowski (2022-2026). Empata amb Tejada (1953-1961), Zabalza (1967-1973) i Gabri (1999-2006) en el ➡️ 86è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "20:43",
+      "ts": "2026-12-02T20:23:14.622628",
+      "collage": "collages/collage_1796239394184734.webp"
     }
   ],
   "baseline": {
@@ -25488,9 +25495,9 @@
   "match_rival": "Atletico Madrid",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Atletico Madrid",
-    "compte_enrere": "0d 0h 47m 38s",
+    "compte_enrere": "0d 0h 47m 1s",
     "kickoff_ts": 1796243400
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:42:09"
+  "ultima_actualitzacio": "20:43:10"
 }
