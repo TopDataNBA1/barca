@@ -5669,6 +5669,13 @@
       "hora": "22:56",
       "ts": "2026-12-02T22:55:35.803483",
       "collage": "collages/collage_1796248535594555.webp"
+    },
+    {
+      "text": "178è partit oficial per a Gavi amb el Barça. Supera Bosch (1951-1959). Empata amb Benítez (1961-1968) en el ➡️ 102è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "23:12",
+      "ts": "2026-12-02T23:12:56.167447",
+      "collage": "collages/collage_1796249575136272.webp"
     }
   ],
   "baseline": {
@@ -6396,7 +6403,7 @@
       },
       "Pablo Martín Páez Gavira": {
         "alias": "Gavi",
-        "pj": 177,
+        "pj": 178,
         "g": 10,
         "inici": "2021",
         "final": "2027"
@@ -6893,7 +6900,7 @@
       },
       "Andreas Bødtker Christensen": {
         "alias": "Christensen",
-        "pj": 107,
+        "pj": 108,
         "g": 5,
         "inici": "2022",
         "final": "2027"
@@ -12943,7 +12950,7 @@
       },
       "Pablo Martín Páez Gavira": {
         "alias": "Gavi",
-        "pj": 126,
+        "pj": 127,
         "g": 6,
         "inici": "2021",
         "final": "2027"
@@ -13384,7 +13391,7 @@
       },
       "Andreas Bødtker Christensen": {
         "alias": "Christensen",
-        "pj": 79,
+        "pj": 80,
         "g": 3,
         "inici": "2022",
         "final": "2027"
@@ -25548,5 +25555,5 @@
     "kickoff_ts": 1796243647
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "22:56:39"
+  "ultima_actualitzacio": "23:12:59"
 }
