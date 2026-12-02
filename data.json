@@ -5543,6 +5543,13 @@
       "hora": "20:32",
       "ts": "2026-12-02T20:23:10.880183",
       "collage": "collages/collage_1796239390692269.webp"
+    },
+    {
+      "text": "18è partit oficial per a Gordon amb el Barça. Supera Martínez (1915-1922), Lecuona (1934-1935), Herrerita (1939-1940), Homedes (1939-1940), Aloy (1950-1954), Estrems (1956-1960) i Adeyemi (2026-2027). Empata amb Amechazurra (1909-1914), Iborra (1935-1936), Vergara (1940-1941), Mir (1975-1980) i Ilaix Moriba (2020-2021) en el ➡️ 443è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "20:33",
+      "ts": "2026-12-02T20:23:11.700819",
+      "collage": "collages/collage_1796239391014118.webp"
     }
   ],
   "baseline": {
@@ -25418,9 +25425,9 @@
   "match_rival": "Atletico Madrid",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Atletico Madrid",
-    "compte_enrere": "0d 0h 57m 30s",
-    "kickoff_ts": 1796243400
+    "compte_enrere": "0d 0h 56m 16s",
+    "kickoff_ts": 1796243399
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:32:08"
+  "ultima_actualitzacio": "20:33:09"
 }
