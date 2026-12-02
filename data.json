@@ -5508,6 +5508,13 @@
       "hora": "20:27",
       "ts": "2026-12-02T20:23:09.705710",
       "collage": "collages/collage_1796239389173970.webp"
+    },
+    {
+      "text": "74è partit de Lliga per a Gerard Martín amb el Barça. Empata amb Heredia (1974-1980), Estella (1979-1983), Yaya Touré (2007-2010) i Griezmann (2019-2022) en el ➡️ 173è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "20:28",
+      "ts": "2026-12-02T20:23:09.705710",
+      "collage": "collages/collage_1796239389496811.webp"
     }
   ],
   "baseline": {
@@ -25383,9 +25390,9 @@
   "match_rival": "Atletico Madrid",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Atletico Madrid",
-    "compte_enrere": "0d 1h 3m 3s",
+    "compte_enrere": "0d 1h 1m 49s",
     "kickoff_ts": 1796243400
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:27:08"
+  "ultima_actualitzacio": "20:28:08"
 }
