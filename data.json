@@ -5829,6 +5829,13 @@
       "hora": "20:06",
       "ts": "2026-12-05T19:53:11.180106",
       "collage": "collages/collage_1796496791011160.webp"
+    },
+    {
+      "text": "17è partit oficial per a Rodri amb el Barça. Supera Forns (1908-1913), Surroca (1921-1926), Pagès (1934-1936), Argemí (1935-1940), Badenes (1946-1949), Moll (1954-1956), García Castany (1968-1971), Fontàs (2008-2013) i Vitor Roque (2023-2024). Empata amb Martínez (1915-1922), Lecuona (1934-1935), Herrerita (1939-1940), Homedes (1939-1940), Aloy (1950-1954) i Estrems (1956-1960) en el ➡️ 450è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "20:07",
+      "ts": "2026-12-05T19:53:11.814996",
+      "collage": "collages/collage_1796496791282074.webp"
     }
   ],
   "baseline": {
@@ -25746,9 +25753,9 @@
   "match_rival": "Celta De Vigo",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Celta De Vigo",
-    "compte_enrere": "0d 0h 53m 13s",
-    "kickoff_ts": 1796500800
+    "compte_enrere": "0d 0h 52m 36s",
+    "kickoff_ts": 1796500799
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:06:08"
+  "ultima_actualitzacio": "20:07:08"
 }
