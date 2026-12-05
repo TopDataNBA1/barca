@@ -5780,6 +5780,13 @@
       "hora": "19:59",
       "ts": "2026-12-05T19:53:09.115384",
       "collage": "collages/collage_1796496788717493.webp"
+    },
+    {
+      "text": "136è partit de Lliga per a Koundé amb el Barça. Empata amb Raphinha (2022-2027) en el ➡️ 93è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "20:00",
+      "ts": "2026-12-05T19:53:09.116369",
+      "collage": "collages/collage_1796496788955436.webp"
     }
   ],
   "baseline": {
@@ -25697,9 +25704,9 @@
   "match_rival": "Celta De Vigo",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Celta De Vigo",
-    "compte_enrere": "0d 1h 1m 14s",
+    "compte_enrere": "0d 1h 0m 0s",
     "kickoff_ts": 1796500800
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "19:59:07"
+  "ultima_actualitzacio": "20:00:07"
 }
