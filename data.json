@@ -5808,6 +5808,13 @@
       "hora": "20:03",
       "ts": "2026-12-05T19:53:10.166181",
       "collage": "collages/collage_1796496789743185.webp"
+    },
+    {
+      "text": "102è partit de Lliga per a Fermín amb el Barça. Supera Serna (1988-1993) i ara ocupa el ➡️ 133è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "20:04",
+      "ts": "2026-12-05T19:53:10.166181",
+      "collage": "collages/collage_1796496789970129.webp"
     }
   ],
   "baseline": {
@@ -25725,9 +25732,9 @@
   "match_rival": "Celta De Vigo",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Celta De Vigo",
-    "compte_enrere": "0d 0h 56m 55s",
+    "compte_enrere": "0d 0h 55m 41s",
     "kickoff_ts": 1796500800
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:03:08"
+  "ultima_actualitzacio": "20:04:08"
 }
