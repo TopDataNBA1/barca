@@ -5997,6 +5997,20 @@
       "hora": "22:49",
       "ts": "2026-12-05T22:48:37.784769",
       "collage": "collages/collage_1796507317589157.webp"
+    },
+    {
+      "text": "⚽ 100è gol de Raphinha amb el Barça. Supera Pedro (2007-2016) i ara ocupa el ➡️ 20è lloc històric del club.. Raphinha es converteix en el 19è jugador que arriba als 100 gols amb el Barça.",
+      "tipus": "prioritaria",
+      "hora": "22:50",
+      "ts": "2026-12-05T22:49:52.697504",
+      "collage": "collages/collage_1796507392341307.webp"
+    },
+    {
+      "text": "⚽ 65è gol de Raphinha a la Lliga amb el Barça. . Ocupa el ➡️ 22è lloc històric del club a la Lliga.",
+      "tipus": "prioritaria",
+      "hora": "22:50",
+      "ts": "2026-12-05T22:49:52.697504",
+      "collage": "collages/collage_1796507392552890.webp"
     }
   ],
   "baseline": {
@@ -25918,5 +25932,5 @@
     "kickoff_ts": 1796501605
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "22:49:38"
+  "ultima_actualitzacio": "22:50:40"
 }
