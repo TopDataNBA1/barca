@@ -5815,6 +5815,13 @@
       "hora": "20:04",
       "ts": "2026-12-05T19:53:10.166181",
       "collage": "collages/collage_1796496789970129.webp"
+    },
+    {
+      "text": "180è partit oficial per a Gavi amb el Barça. Supera Urbano (1982-1992). Empata amb Cruyff (1973-1978) en el ➡️ 100è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "20:05",
+      "ts": "2026-12-05T19:53:11.180106",
+      "collage": "collages/collage_1796496790238176.webp"
     }
   ],
   "baseline": {
@@ -25732,9 +25739,9 @@
   "match_rival": "Celta De Vigo",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Celta De Vigo",
-    "compte_enrere": "0d 0h 55m 41s",
+    "compte_enrere": "0d 0h 54m 27s",
     "kickoff_ts": 1796500800
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:04:08"
+  "ultima_actualitzacio": "20:05:08"
 }
