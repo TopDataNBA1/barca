@@ -5969,6 +5969,13 @@
       "hora": "22:42",
       "ts": "2026-12-05T22:41:47.620081",
       "collage": "collages/collage_1796506907430834.webp"
+    },
+    {
+      "text": "105è partit oficial per a Dani Olmo amb el Barça. . Ocupa el ➡️ 177è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "22:43",
+      "ts": "2026-12-05T22:41:48.199063",
+      "collage": "collages/collage_1796506907753599.webp"
     }
   ],
   "baseline": {
@@ -25890,5 +25897,5 @@
     "kickoff_ts": 1796501605
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "22:42:48"
+  "ultima_actualitzacio": "22:43:48"
 }
