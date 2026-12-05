@@ -5773,6 +5773,13 @@
       "hora": "19:58",
       "ts": "2026-12-05T19:53:08.645517",
       "collage": "collages/collage_1796496788458595.webp"
+    },
+    {
+      "text": "201è partit oficial per a Koundé amb el Barça. . Ocupa el ➡️ 80è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "19:59",
+      "ts": "2026-12-05T19:53:09.115384",
+      "collage": "collages/collage_1796496788717493.webp"
     }
   ],
   "baseline": {
@@ -25690,9 +25697,9 @@
   "match_rival": "Celta De Vigo",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Celta De Vigo",
-    "compte_enrere": "0d 1h 1m 51s",
+    "compte_enrere": "0d 1h 1m 14s",
     "kickoff_ts": 1796500800
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "19:58:07"
+  "ultima_actualitzacio": "19:59:07"
 }
