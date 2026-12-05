@@ -6011,6 +6011,12 @@
       "hora": "22:50",
       "ts": "2026-12-05T22:49:52.697504",
       "collage": "collages/collage_1796507392552890.webp"
+    },
+    {
+      "text": "📋 05/12/2026 · LLIGA · BARÇA - CELTA DE VIGO",
+      "tipus": "prioritaria",
+      "hora": "23:02",
+      "ts": "2026-12-05T23:02:28.333145"
     }
   ],
   "baseline": {
@@ -25924,7 +25930,7 @@
       }
     }
   },
-  "match_status": "L",
+  "match_status": "C",
   "match_rival": "Celta De Vigo",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Celta De Vigo",
@@ -25932,5 +25938,5 @@
     "kickoff_ts": 1796501605
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "22:50:40"
+  "ultima_actualitzacio": "23:02:33"
 }
