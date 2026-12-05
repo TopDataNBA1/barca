@@ -5822,6 +5822,13 @@
       "hora": "20:05",
       "ts": "2026-12-05T19:53:11.180106",
       "collage": "collages/collage_1796496790238176.webp"
+    },
+    {
+      "text": "128è partit de Lliga per a Gavi amb el Barça. Supera Oleguer (2001-2008) i Dembélé (2017-2023) i ara ocupa el ➡️ 99è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "20:06",
+      "ts": "2026-12-05T19:53:11.180106",
+      "collage": "collages/collage_1796496791011160.webp"
     }
   ],
   "baseline": {
@@ -25739,9 +25746,9 @@
   "match_rival": "Celta De Vigo",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Celta De Vigo",
-    "compte_enrere": "0d 0h 54m 27s",
+    "compte_enrere": "0d 0h 53m 13s",
     "kickoff_ts": 1796500800
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:05:08"
+  "ultima_actualitzacio": "20:06:08"
 }
