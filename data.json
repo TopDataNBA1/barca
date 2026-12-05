@@ -25930,13 +25930,13 @@
       }
     }
   },
-  "match_status": "C",
-  "match_rival": "Celta De Vigo",
+  "match_status": "U",
+  "match_rival": "Manchester City",
   "proper_partit": {
-    "descripcio": "Lliga · Barça - Celta De Vigo",
-    "compte_enrere": "0d 0h 0m 0s",
-    "kickoff_ts": 1796501605
+    "descripcio": "Lliga de Campions · Barça - Manchester City",
+    "compte_enrere": "2d 21h 57m 5s",
+    "kickoff_ts": 1796760000
   },
-  "match_comp": "Lliga",
+  "match_comp": "Lliga de Campions",
   "ultima_actualitzacio": "23:02:33"
 }
