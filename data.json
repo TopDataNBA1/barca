@@ -5759,6 +5759,13 @@
       "hora": "19:56",
       "ts": "2026-12-05T19:53:08.114448",
       "collage": "collages/collage_1796496787950502.webp"
+    },
+    {
+      "text": "83è partit oficial per a João Cancelo amb el Barça. Supera Ramón (1927-1935) i Moreno (1951-1956). Empata amb Parera (1925-1933) i Sans (1943-1950) en el ➡️ 216è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "19:57",
+      "ts": "2026-12-05T19:53:08.645517",
+      "collage": "collages/collage_1796496788193549.webp"
     }
   ],
   "baseline": {
@@ -25676,9 +25683,9 @@
   "match_rival": "Celta De Vigo",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Celta De Vigo",
-    "compte_enrere": "0d 1h 4m 18s",
-    "kickoff_ts": 1796500799
+    "compte_enrere": "0d 1h 3m 5s",
+    "kickoff_ts": 1796500800
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "19:56:07"
+  "ultima_actualitzacio": "19:57:07"
 }
