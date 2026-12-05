@@ -5941,6 +5941,20 @@
       "hora": "22:26",
       "ts": "2026-12-05T22:24:25.062576",
       "collage": "collages/collage_1796505864915043.webp"
+    },
+    {
+      "text": "⚽ 99è gol de Raphinha amb el Barça. Empata amb Pedro (2007-2016) en el ➡️ 20è lloc històric del club.",
+      "tipus": "prioritaria",
+      "hora": "22:36",
+      "ts": "2026-12-05T22:36:49.642095",
+      "collage": "collages/collage_1796506609181504.webp"
+    },
+    {
+      "text": "⚽ 64è gol de Raphinha a la Lliga amb el Barça. Supera Schuster (1980-1988) i Begiristain (1988-1995) i ara ocupa el ➡️ 22è lloc històric del club a la Lliga.",
+      "tipus": "prioritaria",
+      "hora": "22:36",
+      "ts": "2026-12-05T22:36:49.642095",
+      "collage": "collages/collage_1796506609449130.webp"
     }
   ],
   "baseline": {
@@ -6543,7 +6557,7 @@
       "Raphael Dias Belloli": {
         "alias": "Raphinha",
         "pj": 196,
-        "g": 98,
+        "g": 99,
         "inici": "2022",
         "final": "2027"
       },
@@ -13160,7 +13174,7 @@
       "Raphael Dias Belloli": {
         "alias": "Raphinha",
         "pj": 137,
-        "g": 63,
+        "g": 64,
         "inici": "2022",
         "final": "2027"
       },
@@ -25862,5 +25876,5 @@
     "kickoff_ts": 1796501605
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "22:26:53"
+  "ultima_actualitzacio": "22:36:55"
 }
