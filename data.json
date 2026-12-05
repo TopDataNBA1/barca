@@ -5962,6 +5962,13 @@
       "hora": "22:41",
       "ts": "2026-12-05T22:41:47.620081",
       "collage": "collages/collage_1796506907173835.webp"
+    },
+    {
+      "text": "75è partit de Lliga per a Gerard Martín amb el Barça. Supera Heredia (1974-1980), Estella (1979-1983), Yaya Touré (2007-2010) i Griezmann (2019-2022). Empata amb Kocsis (1958-1966) en el ➡️ 172è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "22:42",
+      "ts": "2026-12-05T22:41:47.620081",
+      "collage": "collages/collage_1796506907430834.webp"
     }
   ],
   "baseline": {
@@ -25883,5 +25890,5 @@
     "kickoff_ts": 1796501605
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "22:41:48"
+  "ultima_actualitzacio": "22:42:48"
 }
