@@ -5976,6 +5976,13 @@
       "hora": "22:43",
       "ts": "2026-12-05T22:41:48.199063",
       "collage": "collages/collage_1796506907753599.webp"
+    },
+    {
+      "text": "71è partit de Lliga per a Dani Olmo amb el Barça. Supera Claudio Bravo (2014-2017). Empata amb Mora (1970-1979), Giovanni (1996-1999), Edmílson (2004-2008) i Belletti (2004-2007) en el ➡️ 180è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "22:44",
+      "ts": "2026-12-05T22:41:48.199063",
+      "collage": "collages/collage_1796506908006105.webp"
     }
   ],
   "baseline": {
@@ -25897,5 +25904,5 @@
     "kickoff_ts": 1796501605
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "22:43:48"
+  "ultima_actualitzacio": "22:44:48"
 }
