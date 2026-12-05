@@ -5766,6 +5766,13 @@
       "hora": "19:57",
       "ts": "2026-12-05T19:53:08.645517",
       "collage": "collages/collage_1796496788193549.webp"
+    },
+    {
+      "text": "61è partit de Lliga per a João Cancelo amb el Barça. Supera Arocha (1928-1933). Empata amb Ramón (1928-1935) i Landaburu (1979-1982) en el ➡️ 203è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "19:58",
+      "ts": "2026-12-05T19:53:08.645517",
+      "collage": "collages/collage_1796496788458595.webp"
     }
   ],
   "baseline": {
@@ -25683,9 +25690,9 @@
   "match_rival": "Celta De Vigo",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Celta De Vigo",
-    "compte_enrere": "0d 1h 3m 5s",
+    "compte_enrere": "0d 1h 1m 51s",
     "kickoff_ts": 1796500800
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "19:57:07"
+  "ultima_actualitzacio": "19:58:07"
 }
