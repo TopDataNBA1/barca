@@ -5857,6 +5857,20 @@
       "hora": "20:10",
       "ts": "2026-12-05T19:53:12.543919",
       "collage": "collages/collage_1796496792220962.webp"
+    },
+    {
+      "text": "13è partit oficial per a Gabriel Jesus amb el Barça. Supera Reñé (1910-1913), Riera (1939-1940), Ceballos (1940-1943), Torra (1946-1952), Palau (1968-1969) i Romea (1969-1970). Empata amb Obiols (1928-1929), Llácer (1940-1943), Pais (1961-1962), Ramoní (1969-1971), Roura (1988-1992), Korneev (1994-1995), Dugarry (1997-1998), Òscar López (2002-2004), Samper (2014-2019) i Carles Pérez (2018-2020) en el ➡️ 490è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "20:11",
+      "ts": "2026-12-05T19:53:13.224720",
+      "collage": "collages/collage_1796496792644886.webp"
+    },
+    {
+      "text": "9è partit de Lliga per a Gabriel Jesus amb el Barça. Supera Obiols (1928-1929), Saló (1930-1941), Fuentes (1939-1940), Pascual (1939-1940), Riera (1939-1940), Llácer (1940-1943), Torra (1946-1952), Pais (1961-1962), Fernández (1967-1969), Laredo (1972-1974), Roberto Dinamite (1979-1980), Pinilla (1989-1992), Òscar López (2002-2004), Víctor Sánchez (2007-2009) i Fontàs (2008-2013). Empata amb Llorens (1928-1936), Trujillo (1933-1935), Villacampa (1933-1934), Bardina (1935-1940), Muntaner (1939-1940), Nieto (1941-1942), Montserrat (1942-1945), Noguera (1947-1949), Suco (1959-1961), Paredes (1968-1972), Ramoní (1969-1971), Bio (1977-1979), Angoy (1990-1996) i Damià (2004-2006) en el ➡️ 473è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "20:12",
+      "ts": "2026-12-05T19:53:13.224720",
+      "collage": "collages/collage_1796496792971800.webp"
     }
   ],
   "baseline": {
@@ -25774,9 +25788,9 @@
   "match_rival": "Celta De Vigo",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Celta De Vigo",
-    "compte_enrere": "0d 0h 48m 54s",
+    "compte_enrere": "0d 0h 48m 17s",
     "kickoff_ts": 1796500799
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:10:08"
+  "ultima_actualitzacio": "20:12:08"
 }
