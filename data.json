@@ -5934,6 +5934,13 @@
       "hora": "22:25",
       "ts": "2026-12-05T22:24:25.062576",
       "collage": "collages/collage_1796505864725905.webp"
+    },
+    {
+      "text": "181è partit de Lliga per a Pedri amb el Barça. . Ocupa el ➡️ 58è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "22:26",
+      "ts": "2026-12-05T22:24:25.062576",
+      "collage": "collages/collage_1796505864915043.webp"
     }
   ],
   "baseline": {
@@ -25855,5 +25862,5 @@
     "kickoff_ts": 1796501605
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "22:25:53"
+  "ultima_actualitzacio": "22:26:53"
 }
