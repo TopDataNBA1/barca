@@ -5801,6 +5801,13 @@
       "hora": "20:02",
       "ts": "2026-12-05T19:53:09.680205",
       "collage": "collages/collage_1796496789467272.webp"
+    },
+    {
+      "text": "154è partit oficial per a Fermín amb el Barça. Empata amb Van Bronckhorst (2003-2007) en el ➡️ 127è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "20:03",
+      "ts": "2026-12-05T19:53:10.166181",
+      "collage": "collages/collage_1796496789743185.webp"
     }
   ],
   "baseline": {
@@ -25718,9 +25725,9 @@
   "match_rival": "Celta De Vigo",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Celta De Vigo",
-    "compte_enrere": "0d 0h 57m 32s",
+    "compte_enrere": "0d 0h 56m 55s",
     "kickoff_ts": 1796500800
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:02:07"
+  "ultima_actualitzacio": "20:03:08"
 }
