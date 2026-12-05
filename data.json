@@ -5955,6 +5955,13 @@
       "hora": "22:36",
       "ts": "2026-12-05T22:36:49.642095",
       "collage": "collages/collage_1796506609449130.webp"
+    },
+    {
+      "text": "112è partit oficial per a Gerard Martín amb el Barça. Supera Pedrol (1926-1941). Empata amb Flotats (1952-1960) en el ➡️ 167è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "22:41",
+      "ts": "2026-12-05T22:41:47.620081",
+      "collage": "collages/collage_1796506907173835.webp"
     }
   ],
   "baseline": {
@@ -7130,7 +7137,7 @@
       },
       "Gerard Martín Langreo": {
         "alias": "Gerard Martín",
-        "pj": 111,
+        "pj": 112,
         "g": 2,
         "inici": "2024",
         "final": "2027"
@@ -7193,7 +7200,7 @@
       },
       "Daniel Olmo Carvajal": {
         "alias": "Dani Olmo",
-        "pj": 104,
+        "pj": 105,
         "g": 22,
         "inici": "2024",
         "final": "2027"
@@ -13761,7 +13768,7 @@
       },
       "Gerard Martín Langreo": {
         "alias": "Gerard Martín",
-        "pj": 74,
+        "pj": 75,
         "g": 2,
         "inici": "2024",
         "final": "2027"
@@ -13817,7 +13824,7 @@
       },
       "Daniel Olmo Carvajal": {
         "alias": "Dani Olmo",
-        "pj": 70,
+        "pj": 71,
         "g": 19,
         "inici": "2024",
         "final": "2027"
@@ -25876,5 +25883,5 @@
     "kickoff_ts": 1796501605
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "22:36:55"
+  "ultima_actualitzacio": "22:41:48"
 }
