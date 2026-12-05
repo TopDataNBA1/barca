@@ -5787,6 +5787,13 @@
       "hora": "20:00",
       "ts": "2026-12-05T19:53:09.116369",
       "collage": "collages/collage_1796496788955436.webp"
+    },
+    {
+      "text": "144è partit oficial per a Cubarsí amb el Barça. Supera Bravo (1940-1948) i Serna (1988-1993). Empata amb Hesp (1997-2000) en el ➡️ 135è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "20:01",
+      "ts": "2026-12-05T19:53:09.680205",
+      "collage": "collages/collage_1796496789198341.webp"
     }
   ],
   "baseline": {
@@ -25704,9 +25711,9 @@
   "match_rival": "Celta De Vigo",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Celta De Vigo",
-    "compte_enrere": "0d 1h 0m 0s",
+    "compte_enrere": "0d 0h 58m 46s",
     "kickoff_ts": 1796500800
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:00:07"
+  "ultima_actualitzacio": "20:01:07"
 }
