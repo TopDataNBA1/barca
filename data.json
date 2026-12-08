@@ -6241,6 +6241,13 @@
       "hora": "22:45",
       "ts": "2026-12-08T22:42:00.831598",
       "collage": "collages/collage_1796766120569685.webp"
+    },
+    {
+      "text": "181è partit oficial per a Gavi amb el Barça. Supera Cruyff (1973-1978). Empata amb Eric Garcia (2021-2027) en el ➡️ 100è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "22:48",
+      "ts": "2026-12-08T22:48:14.730159",
+      "collage": "collages/collage_1796766494255316.webp"
     }
   ],
   "baseline": {
@@ -6954,7 +6961,7 @@
       },
       "Pablo Martín Páez Gavira": {
         "alias": "Gavi",
-        "pj": 180,
+        "pj": 181,
         "g": 11,
         "inici": "2021",
         "final": "2027"
@@ -19145,7 +19152,7 @@
       },
       "Pablo Martín Páez Gavira": {
         "alias": "Gavi",
-        "pj": 31,
+        "pj": 32,
         "g": 1,
         "inici": "2021",
         "final": "2027"
@@ -26162,5 +26169,5 @@
     "kickoff_ts": 1796760141
   },
   "match_comp": "Lliga de Campions",
-  "ultima_actualitzacio": "22:45:03"
+  "ultima_actualitzacio": "22:48:18"
 }
