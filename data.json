@@ -6080,6 +6080,13 @@
       "hora": "20:03",
       "ts": "2026-12-08T19:55:44.008996",
       "collage": "collages/collage_1796756143018178.webp"
+    },
+    {
+      "text": "31è partit de Lliga de Campions per a Cubarsí amb el Barça. Supera Stoichkov (1991-1998) i Dembélé (2017-2023). Empata amb Ferrer (1991-1998) i Gavi (2021-2027) en el ➡️ 48è lloc històric del club a la Lliga de Campions.",
+      "tipus": "programada",
+      "hora": "20:04",
+      "ts": "2026-12-08T19:55:44.009996",
+      "collage": "collages/collage_1796756143784089.webp"
     }
   ],
   "baseline": {
@@ -25997,9 +26004,9 @@
   "match_rival": "Manchester City",
   "proper_partit": {
     "descripcio": "Lliga de Campions · Barça - Manchester City",
-    "compte_enrere": "0d 0h 56m 12s",
+    "compte_enrere": "0d 0h 55m 35s",
     "kickoff_ts": 1796759999
   },
   "match_comp": "Lliga de Campions",
-  "ultima_actualitzacio": "20:03:42"
+  "ultima_actualitzacio": "20:04:42"
 }
