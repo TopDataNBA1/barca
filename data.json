@@ -6017,6 +6017,13 @@
       "tipus": "prioritaria",
       "hora": "23:02",
       "ts": "2026-12-05T23:02:28.333145"
+    },
+    {
+      "text": "66è partit oficial per a Joan Garcia amb el Barça. Supera Fortes (1975-1979), Romário (1993-1995) i Song (2012-2014). Empata amb Mingueza (2019-2022) en el ➡️ 252è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "19:55",
+      "ts": "2026-12-08T19:55:40.881412",
+      "collage": "collages/collage_1796756140201339.webp"
     }
   ],
   "baseline": {
@@ -6576,7 +6583,7 @@
       },
       "Jules Olivier Koundé": {
         "alias": "Koundé",
-        "pj": 201,
+        "pj": 202,
         "g": 11,
         "inici": "2022",
         "final": "2027"
@@ -6604,7 +6611,7 @@
       },
       "Raphael Dias Belloli": {
         "alias": "Raphinha",
-        "pj": 196,
+        "pj": 197,
         "g": 100,
         "inici": "2022",
         "final": "2027"
@@ -6723,7 +6730,7 @@
       },
       "Eric Garcia Martret": {
         "alias": "Eric Garcia",
-        "pj": 180,
+        "pj": 181,
         "g": 8,
         "inici": "2021",
         "final": "2027"
@@ -6912,7 +6919,7 @@
       },
       "Fermín López Marín": {
         "alias": "Fermín",
-        "pj": 154,
+        "pj": 155,
         "g": 41,
         "inici": "2023",
         "final": "2027"
@@ -6968,7 +6975,7 @@
       },
       "Pau Cubarsí Paredes": {
         "alias": "Cubarsí",
-        "pj": 144,
+        "pj": 145,
         "g": 2,
         "inici": "2023",
         "final": "2027"
@@ -7192,7 +7199,7 @@
       },
       "Gerard Martín Langreo": {
         "alias": "Gerard Martín",
-        "pj": 112,
+        "pj": 113,
         "g": 2,
         "inici": "2024",
         "final": "2027"
@@ -7255,7 +7262,7 @@
       },
       "Daniel Olmo Carvajal": {
         "alias": "Dani Olmo",
-        "pj": 105,
+        "pj": 106,
         "g": 22,
         "inici": "2024",
         "final": "2027"
@@ -7801,7 +7808,7 @@
       },
       "Joan Garcia Pons": {
         "alias": "Joan Garcia",
-        "pj": 65,
+        "pj": 66,
         "g": 0,
         "inici": "2025",
         "final": "2027"
@@ -9019,14 +9026,14 @@
       },
       "Anthony Michael Gordon": {
         "alias": "Gordon",
-        "pj": 20,
+        "pj": 21,
         "g": 6,
         "inici": "2026",
         "final": "2027"
       },
       "Karim-David Adeyemi": {
         "alias": "Adeyemi",
-        "pj": 20,
+        "pj": 21,
         "g": 5,
         "inici": "2026",
         "final": "2027"
@@ -9166,7 +9173,7 @@
       },
       "Rodrigo Hernández Cascante": {
         "alias": "Rodri",
-        "pj": 17,
+        "pj": 18,
         "g": 1,
         "inici": "2026",
         "final": "2027"
@@ -18802,14 +18809,14 @@
       },
       "Jules Olivier Koundé": {
         "alias": "Koundé",
-        "pj": 37,
+        "pj": 38,
         "g": 2,
         "inici": "2022",
         "final": "2027"
       },
       "Raphael Dias Belloli": {
         "alias": "Raphinha",
-        "pj": 37,
+        "pj": 38,
         "g": 23,
         "inici": "2022",
         "final": "2027"
@@ -18851,7 +18858,7 @@
       },
       "Fermín López Marín": {
         "alias": "Fermín",
-        "pj": 35,
+        "pj": 36,
         "g": 10,
         "inici": "2023",
         "final": "2027"
@@ -18942,7 +18949,7 @@
       },
       "Pau Cubarsí Paredes": {
         "alias": "Cubarsí",
-        "pj": 30,
+        "pj": 31,
         "g": 0,
         "inici": "2023",
         "final": "2027"
@@ -18963,7 +18970,7 @@
       },
       "Eric Garcia Martret": {
         "alias": "Eric Garcia",
-        "pj": 29,
+        "pj": 30,
         "g": 2,
         "inici": "2021",
         "final": "2027"
@@ -19075,7 +19082,7 @@
       },
       "Gerard Martín Langreo": {
         "alias": "Gerard Martín",
-        "pj": 24,
+        "pj": 25,
         "g": 0,
         "inici": "2024",
         "final": "2027"
@@ -19089,7 +19096,7 @@
       },
       "Daniel Olmo Carvajal": {
         "alias": "Dani Olmo",
-        "pj": 23,
+        "pj": 24,
         "g": 3,
         "inici": "2024",
         "final": "2027"
@@ -19348,7 +19355,7 @@
       },
       "Joan Garcia Pons": {
         "alias": "Joan Garcia",
-        "pj": 14,
+        "pj": 15,
         "g": 0,
         "inici": "2025",
         "final": "2027"
@@ -20118,7 +20125,7 @@
       },
       "Anthony Michael Gordon": {
         "alias": "Gordon",
-        "pj": 5,
+        "pj": 6,
         "g": 3,
         "inici": "2026",
         "final": "2027"
@@ -20251,14 +20258,14 @@
       },
       "Karim-David Adeyemi": {
         "alias": "Adeyemi",
-        "pj": 4,
+        "pj": 5,
         "g": 3,
         "inici": "2026",
         "final": "2027"
       },
       "Rodrigo Hernández Cascante": {
         "alias": "Rodri",
-        "pj": 4,
+        "pj": 5,
         "g": 0,
         "inici": "2026",
         "final": "2027"
@@ -25934,9 +25941,9 @@
   "match_rival": "Manchester City",
   "proper_partit": {
     "descripcio": "Lliga de Campions · Barça - Manchester City",
-    "compte_enrere": "0d 1h 4m 57s",
+    "compte_enrere": "0d 1h 4m 20s",
     "kickoff_ts": 1796759999
   },
   "match_comp": "Lliga de Campions",
-  "ultima_actualitzacio": "23:02:33"
+  "ultima_actualitzacio": "19:55:41"
 }
