@@ -6255,6 +6255,12 @@
       "hora": "22:49",
       "ts": "2026-12-08T22:48:14.731159",
       "collage": "collages/collage_1796766494520227.webp"
+    },
+    {
+      "text": "📋 08/12/2026 · LLIGA DE CAMPIONS · BARÇA - MANCHESTER CITY",
+      "tipus": "prioritaria",
+      "hora": "22:52",
+      "ts": "2026-12-08T22:52:45.862712"
     }
   ],
   "baseline": {
@@ -26168,13 +26174,13 @@
       }
     }
   },
-  "match_status": "C",
-  "match_rival": "Manchester City",
+  "match_status": "U",
+  "match_rival": "Malaga",
   "proper_partit": {
-    "descripcio": "Lliga de Campions · Barça - Manchester City",
-    "compte_enrere": "0d 0h 0m 0s",
-    "kickoff_ts": 1796760141
+    "descripcio": "Lliga · Barça - Malaga",
+    "compte_enrere": "3d 19h 36m 47s",
+    "kickoff_ts": 1797096599
   },
-  "match_comp": "Lliga de Campions",
-  "ultima_actualitzacio": "22:49:18"
+  "match_comp": "Lliga",
+  "ultima_actualitzacio": "22:52:48"
 }
