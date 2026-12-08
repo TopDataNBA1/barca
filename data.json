@@ -6059,6 +6059,20 @@
       "hora": "20:00",
       "ts": "2026-12-08T19:55:42.465372",
       "collage": "collages/collage_1796756142271425.webp"
+    },
+    {
+      "text": "202è partit oficial per a Koundé amb el Barça. . Ocupa el ➡️ 80è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "20:01",
+      "ts": "2026-12-08T19:55:42.956198",
+      "collage": "collages/collage_1796756142523359.webp"
+    },
+    {
+      "text": "38è partit de Lliga de Campions per a Koundé amb el Barça. Supera Abidal (2007-2013) i Lamine Yamal (2023-2027). Empata amb Lewandowski (2022-2026) en el ➡️ 30è lloc històric del club a la Lliga de Campions.",
+      "tipus": "programada",
+      "hora": "20:02",
+      "ts": "2026-12-08T19:55:42.956198",
+      "collage": "collages/collage_1796756142793252.webp"
     }
   ],
   "baseline": {
@@ -25976,9 +25990,9 @@
   "match_rival": "Manchester City",
   "proper_partit": {
     "descripcio": "Lliga de Campions · Barça - Manchester City",
-    "compte_enrere": "0d 0h 58m 40s",
-    "kickoff_ts": 1796760000
+    "compte_enrere": "0d 0h 57m 26s",
+    "kickoff_ts": 1796759999
   },
   "match_comp": "Lliga de Campions",
-  "ultima_actualitzacio": "20:00:41"
+  "ultima_actualitzacio": "20:02:41"
 }
