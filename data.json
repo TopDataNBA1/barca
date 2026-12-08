@@ -6122,6 +6122,13 @@
       "hora": "20:09",
       "ts": "2026-12-08T19:55:45.690970",
       "collage": "collages/collage_1796756145171912.webp"
+    },
+    {
+      "text": "36è partit de Lliga de Campions per a Fermín amb el Barça. Supera Nadal (1991-1999), Ronaldinho (2004-2008) i Araújo (2019-2026). Empata amb Gabri (1999-2006) en el ➡️ 35è lloc històric del club a la Lliga de Campions.",
+      "tipus": "programada",
+      "hora": "20:10",
+      "ts": "2026-12-08T19:55:45.690970",
+      "collage": "collages/collage_1796756145470061.webp"
     }
   ],
   "baseline": {
@@ -26039,9 +26046,9 @@
   "match_rival": "Manchester City",
   "proper_partit": {
     "descripcio": "Lliga de Campions · Barça - Manchester City",
-    "compte_enrere": "0d 0h 50m 2s",
+    "compte_enrere": "0d 0h 48m 48s",
     "kickoff_ts": 1796760000
   },
   "match_comp": "Lliga de Campions",
-  "ultima_actualitzacio": "20:09:42"
+  "ultima_actualitzacio": "20:10:42"
 }
