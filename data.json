@@ -6220,6 +6220,20 @@
       "hora": "22:42",
       "ts": "2026-12-08T22:42:00.068851",
       "collage": "collages/collage_1796766119555974.webp"
+    },
+    {
+      "text": "34è partit de Lliga de Campions per a Balde amb el Barça. Supera Motta (2001-2007) i Lenglet (2018-2022). Empata amb Koeman (1991-1995), Abelardo (1994-2002), Adriano (2010-2016) i Ferran Torres (2022-2026) en el ➡️ 40è lloc històric del club a la Lliga de Campions.",
+      "tipus": "programada",
+      "hora": "22:43",
+      "ts": "2026-12-08T22:42:00.068851",
+      "collage": "collages/collage_1796766119865919.webp"
+    },
+    {
+      "text": "14è partit oficial per a Gabriel Jesus amb el Barça. Supera Obiols (1928-1929), Llácer (1940-1943), Pais (1961-1962), Ramoní (1969-1971), Roura (1988-1992), Korneev (1994-1995), Dugarry (1997-1998), Òscar López (2002-2004), Samper (2014-2019) i Carles Pérez (2018-2020). Empata amb Alfred Massana (1911-1916), Helguera (1932-1933), Betancourt (1942-1944), Virgós (1945-1950), Colino (1945-1948), Suco (1959-1961), Juanito (1968-1969), Romero (1970-1972), López López (1984-1988), Pinilla (1989-1992), Moreno (1995-1996), Víctor Sánchez (2007-2009), Chygrynskiy (2009-2010) i Abde (2021-2024) en el ➡️ 476è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "22:44",
+      "ts": "2026-12-08T22:42:00.831598",
+      "collage": "collages/collage_1796766120232815.webp"
     }
   ],
   "baseline": {
@@ -26141,5 +26155,5 @@
     "kickoff_ts": 1796760141
   },
   "match_comp": "Lliga de Campions",
-  "ultima_actualitzacio": "22:42:03"
+  "ultima_actualitzacio": "22:44:03"
 }
