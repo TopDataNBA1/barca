@@ -6038,6 +6038,13 @@
       "hora": "19:57",
       "ts": "2026-12-08T19:55:41.953427",
       "collage": "collages/collage_1796756140957403.webp"
+    },
+    {
+      "text": "30è partit de Lliga de Campions per a Eric Garcia amb el Barça. Supera Amor (1991-1998) i Yaya Touré (2007-2010). Empata amb Stoichkov (1991-1998) i Dembélé (2017-2023) en el ➡️ 50è lloc històric del club a la Lliga de Campions.",
+      "tipus": "programada",
+      "hora": "19:58",
+      "ts": "2026-12-08T19:55:41.953427",
+      "collage": "collages/collage_1796756141763490.webp"
     }
   ],
   "baseline": {
@@ -25955,9 +25962,9 @@
   "match_rival": "Manchester City",
   "proper_partit": {
     "descripcio": "Lliga de Campions · Barça - Manchester City",
-    "compte_enrere": "0d 1h 1m 45s",
+    "compte_enrere": "0d 1h 0m 31s",
     "kickoff_ts": 1796760000
   },
   "match_comp": "Lliga de Campions",
-  "ultima_actualitzacio": "19:57:41"
+  "ultima_actualitzacio": "19:58:41"
 }
