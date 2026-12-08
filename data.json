@@ -6213,6 +6213,13 @@
       "hora": "22:37",
       "ts": "2026-12-08T22:37:01.272229",
       "collage": "collages/collage_1796765821093272.webp"
+    },
+    {
+      "text": "175è partit oficial per a Balde amb el Barça. Supera Raich (1934-1945), Manchón (1950-1957) i Goikoetxea (1990-1994). Empata amb Oleguer (2001-2008) en el ➡️ 108è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "22:42",
+      "ts": "2026-12-08T22:42:00.068851",
+      "collage": "collages/collage_1796766119555974.webp"
     }
   ],
   "baseline": {
@@ -6982,7 +6989,7 @@
       },
       "Alejandro Balde Martínez": {
         "alias": "Balde",
-        "pj": 174,
+        "pj": 175,
         "g": 3,
         "inici": "2021",
         "final": "2027"
@@ -9670,7 +9677,7 @@
       },
       "Gabriel Fernando de Jesus": {
         "alias": "Gabriel Jesus",
-        "pj": 13,
+        "pj": 14,
         "g": 5,
         "inici": "2026",
         "final": "2027"
@@ -19096,7 +19103,7 @@
       },
       "Alejandro Balde Martínez": {
         "alias": "Balde",
-        "pj": 33,
+        "pj": 34,
         "g": 0,
         "inici": "2021",
         "final": "2027"
@@ -20440,7 +20447,7 @@
       },
       "Gabriel Fernando de Jesus": {
         "alias": "Gabriel Jesus",
-        "pj": 4,
+        "pj": 5,
         "g": 2,
         "inici": "2026",
         "final": "2027"
@@ -26134,5 +26141,5 @@
     "kickoff_ts": 1796760141
   },
   "match_comp": "Lliga de Campions",
-  "ultima_actualitzacio": "22:37:05"
+  "ultima_actualitzacio": "22:42:03"
 }
