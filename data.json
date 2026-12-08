@@ -6199,6 +6199,20 @@
       "hora": "22:29",
       "ts": "2026-12-08T22:28:56.584102",
       "collage": "collages/collage_1796765336374190.webp"
+    },
+    {
+      "text": "⚽ 101è gol de Raphinha amb el Barça. Empata amb Asensi (1970-1981) en el ➡️ 19è lloc històric del club.",
+      "tipus": "prioritaria",
+      "hora": "22:37",
+      "ts": "2026-12-08T22:37:01.272229",
+      "collage": "collages/collage_1796765820789373.webp"
+    },
+    {
+      "text": "⚽ 24è gol de Raphinha a la Lliga de Campions amb el Barça. Supera Lewandowski (2022-2026) i ara ocupa el ➡️ 4t lloc històric del club a la Lliga de Campions.",
+      "tipus": "prioritaria",
+      "hora": "22:37",
+      "ts": "2026-12-08T22:37:01.272229",
+      "collage": "collages/collage_1796765821093272.webp"
     }
   ],
   "baseline": {
@@ -6787,7 +6801,7 @@
       "Raphael Dias Belloli": {
         "alias": "Raphinha",
         "pj": 197,
-        "g": 100,
+        "g": 101,
         "inici": "2022",
         "final": "2027"
       },
@@ -18992,7 +19006,7 @@
       "Raphael Dias Belloli": {
         "alias": "Raphinha",
         "pj": 38,
-        "g": 23,
+        "g": 24,
         "inici": "2022",
         "final": "2027"
       },
@@ -26120,5 +26134,5 @@
     "kickoff_ts": 1796760141
   },
   "match_comp": "Lliga de Campions",
-  "ultima_actualitzacio": "22:29:58"
+  "ultima_actualitzacio": "22:37:05"
 }
