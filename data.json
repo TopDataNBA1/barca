@@ -6248,6 +6248,13 @@
       "hora": "22:48",
       "ts": "2026-12-08T22:48:14.730159",
       "collage": "collages/collage_1796766494255316.webp"
+    },
+    {
+      "text": "32è partit de Lliga de Campions per a Gavi amb el Barça. Supera Ferrer (1991-1998) i Cubarsí (2023-2027). Empata amb Deco (2004-2008) en el ➡️ 47è lloc històric del club a la Lliga de Campions.",
+      "tipus": "programada",
+      "hora": "22:49",
+      "ts": "2026-12-08T22:48:14.731159",
+      "collage": "collages/collage_1796766494520227.webp"
     }
   ],
   "baseline": {
@@ -26169,5 +26176,5 @@
     "kickoff_ts": 1796760141
   },
   "match_comp": "Lliga de Campions",
-  "ultima_actualitzacio": "22:48:18"
+  "ultima_actualitzacio": "22:49:18"
 }
