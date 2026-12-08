@@ -6045,6 +6045,13 @@
       "hora": "19:58",
       "ts": "2026-12-08T19:55:41.953427",
       "collage": "collages/collage_1796756141763490.webp"
+    },
+    {
+      "text": "113è partit oficial per a Gerard Martín amb el Barça. Supera Flotats (1952-1960) i ara ocupa el ➡️ 167è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "19:59",
+      "ts": "2026-12-08T19:55:42.465372",
+      "collage": "collages/collage_1796756142018423.webp"
     }
   ],
   "baseline": {
@@ -25962,9 +25969,9 @@
   "match_rival": "Manchester City",
   "proper_partit": {
     "descripcio": "Lliga de Campions · Barça - Manchester City",
-    "compte_enrere": "0d 1h 0m 31s",
+    "compte_enrere": "0d 0h 59m 54s",
     "kickoff_ts": 1796760000
   },
   "match_comp": "Lliga de Campions",
-  "ultima_actualitzacio": "19:58:41"
+  "ultima_actualitzacio": "19:59:41"
 }
