@@ -6234,6 +6234,13 @@
       "hora": "22:44",
       "ts": "2026-12-08T22:42:00.831598",
       "collage": "collages/collage_1796766120232815.webp"
+    },
+    {
+      "text": "5è partit de Lliga de Campions per a Gabriel Jesus amb el Barça. Supera Torres (1974-1975), Marinho (1974-1975), Mora (1974-1975), Pedraza (1985-1986), Clos (1985-1986), Amarilla (1985-1986), Archibald (1985-1986), Òscar (1993-1999), Roger (1997-1999), Dugarry (1997-1998), Pizzi (1997-1998), Petit (2000-2001), Reina (2001-2002), Jonathan dos Santos (2009-2014), Jeffrén (2009-2011), Neto (2019-2022) i Nico (2021-2022). Empata amb Costas (1974-1975), Sadurní (1974-1975), Esteban Vigo (1985-1986), Moratalla (1985-1986), Calderé (1985-1986), Jordi Cruyff (1994-1995), De la Peña (1997-2001), Couto (1997-1998), Arnau (1998-2001), Okunowo (1998-1999), Alfonso (2000-2002), Dutruel (2000-2001), Giovani dos Santos (2007-2008), Aleix Vidal (2015-2018), Alcácer (2016-2018), Riqui Puig (2019-2022), Pablo Torre (2022-2025), Bardghji (2025-2026), Adeyemi (2026-2027) i Rodri (2026-2027) en el ➡️ 202è lloc històric del club a la Lliga de Campions.",
+      "tipus": "programada",
+      "hora": "22:45",
+      "ts": "2026-12-08T22:42:00.831598",
+      "collage": "collages/collage_1796766120569685.webp"
     }
   ],
   "baseline": {
@@ -26155,5 +26162,5 @@
     "kickoff_ts": 1796760141
   },
   "match_comp": "Lliga de Campions",
-  "ultima_actualitzacio": "22:44:03"
+  "ultima_actualitzacio": "22:45:03"
 }
