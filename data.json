@@ -6129,6 +6129,13 @@
       "hora": "20:10",
       "ts": "2026-12-08T19:55:45.690970",
       "collage": "collages/collage_1796756145470061.webp"
+    },
+    {
+      "text": "21è partit oficial per a Adeyemi amb el Barça. Supera Cabanes (1933-1935), Arana (1934-1936), Emilín (1939-1940), Ribas (1939-1940), Juanjo (1977-1979) i Davids (2003-2004). Empata amb Pinto (1959-1961), Torrent (1964-1968), Sergi (1987-1991), Okunowo (1998-2002), Adama (2013-2022) i Neto (2019-2022) en el ➡️ 423è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "20:11",
+      "ts": "2026-12-08T19:55:46.299917",
+      "collage": "collages/collage_1796756145779940.webp"
     }
   ],
   "baseline": {
@@ -26046,9 +26053,9 @@
   "match_rival": "Manchester City",
   "proper_partit": {
     "descripcio": "Lliga de Campions · Barça - Manchester City",
-    "compte_enrere": "0d 0h 48m 48s",
+    "compte_enrere": "0d 0h 47m 34s",
     "kickoff_ts": 1796760000
   },
   "match_comp": "Lliga de Campions",
-  "ultima_actualitzacio": "20:10:42"
+  "ultima_actualitzacio": "20:11:42"
 }
