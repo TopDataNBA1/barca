@@ -6094,6 +6094,13 @@
       "hora": "20:05",
       "ts": "2026-12-08T19:55:44.667000",
       "collage": "collages/collage_1796756144106963.webp"
+    },
+    {
+      "text": "6è partit de Lliga de Campions per a Gordon amb el Barça. Supera Costas (1974-1975), Sadurní (1974-1975), Esteban Vigo (1985-1986), Moratalla (1985-1986), Calderé (1985-1986), Jordi Cruyff (1994-1995), De la Peña (1997-2001), Couto (1997-1998), Arnau (1998-2001), Okunowo (1998-1999), Alfonso (2000-2002), Dutruel (2000-2001), Giovani dos Santos (2007-2008), Aleix Vidal (2015-2018), Alcácer (2016-2018), Riqui Puig (2019-2022), Pablo Torre (2022-2025) i Bardghji (2025-2026). Empata amb Olivella (1959-1961), Foncho (1960-1961), Juan Carlos (1974-1975), Gallego (1974-1975), Schuster (1985-1986), Serna (1991-1993), Quique Estebaranz (1993-1994), Ezquerro (2005-2008), Deulofeu (2011-2018), Vermaelen (2014-2019), Sandro (2014-2016), Denis Suárez (2016-2019), Braithwaite (2020-2021), Kessié (2022-2023) i Pau Víctor (2024-2025) en el ➡️ 187è lloc històric del club a la Lliga de Campions.",
+      "tipus": "programada",
+      "hora": "20:06",
+      "ts": "2026-12-08T19:55:44.667000",
+      "collage": "collages/collage_1796756144440965.webp"
     }
   ],
   "baseline": {
@@ -26011,9 +26018,9 @@
   "match_rival": "Manchester City",
   "proper_partit": {
     "descripcio": "Lliga de Campions · Barça - Manchester City",
-    "compte_enrere": "0d 0h 54m 22s",
+    "compte_enrere": "0d 0h 53m 8s",
     "kickoff_ts": 1796760000
   },
   "match_comp": "Lliga de Campions",
-  "ultima_actualitzacio": "20:05:42"
+  "ultima_actualitzacio": "20:06:42"
 }
