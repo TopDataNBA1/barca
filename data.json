@@ -6157,6 +6157,20 @@
       "hora": "20:14",
       "ts": "2026-12-08T19:55:46.936910",
       "collage": "collages/collage_1796756146700987.webp"
+    },
+    {
+      "text": "197è partit oficial per a Raphinha amb el Barça. Supera Escolà (1934-1948) i Robert (1986-1990). Empata amb Velasco (1942-1955) en el ➡️ 83è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "20:15",
+      "ts": "2026-12-08T19:55:47.477161",
+      "collage": "collages/collage_1796756147008977.webp"
+    },
+    {
+      "text": "38è partit de Lliga de Campions per a Raphinha amb el Barça. Supera Abidal (2007-2013) i Lamine Yamal (2023-2027). Empata amb Lewandowski (2022-2026) en el ➡️ 30è lloc històric del club a la Lliga de Campions.",
+      "tipus": "programada",
+      "hora": "20:16",
+      "ts": "2026-12-08T19:55:47.477161",
+      "collage": "collages/collage_1796756147303218.webp"
     }
   ],
   "baseline": {
@@ -26074,9 +26088,9 @@
   "match_rival": "Manchester City",
   "proper_partit": {
     "descripcio": "Lliga de Campions · Barça - Manchester City",
-    "compte_enrere": "0d 0h 44m 29s",
+    "compte_enrere": "0d 0h 43m 15s",
     "kickoff_ts": 1796759999
   },
   "match_comp": "Lliga de Campions",
-  "ultima_actualitzacio": "20:14:43"
+  "ultima_actualitzacio": "20:16:43"
 }
