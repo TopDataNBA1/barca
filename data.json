@@ -6101,6 +6101,13 @@
       "hora": "20:06",
       "ts": "2026-12-08T19:55:44.667000",
       "collage": "collages/collage_1796756144440965.webp"
+    },
+    {
+      "text": "106è partit oficial per a Dani Olmo amb el Barça. Empata amb Coutinho (2017-2022) en el ➡️ 176è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "20:07",
+      "ts": "2026-12-08T19:55:45.114931",
+      "collage": "collages/collage_1796756144723982.webp"
     }
   ],
   "baseline": {
@@ -26018,9 +26025,9 @@
   "match_rival": "Manchester City",
   "proper_partit": {
     "descripcio": "Lliga de Campions · Barça - Manchester City",
-    "compte_enrere": "0d 0h 53m 8s",
+    "compte_enrere": "0d 0h 51m 54s",
     "kickoff_ts": 1796760000
   },
   "match_comp": "Lliga de Campions",
-  "ultima_actualitzacio": "20:06:42"
+  "ultima_actualitzacio": "20:07:42"
 }
