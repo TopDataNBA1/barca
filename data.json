@@ -6024,6 +6024,20 @@
       "hora": "19:55",
       "ts": "2026-12-08T19:55:40.881412",
       "collage": "collages/collage_1796756140201339.webp"
+    },
+    {
+      "text": "15è partit de Lliga de Campions per a Joan Garcia amb el Barça. Supera Larsson (2004-2006). Empata amb Migueli (1974-1986), Romário (1993-1995), Zenden (1998-2001), Geovanni (2001-2003), Mendieta (2002-2003) i Iñigo Martínez (2023-2025) en el ➡️ 103è lloc històric del club a la Lliga de Campions.",
+      "tipus": "programada",
+      "hora": "19:56",
+      "ts": "2026-12-08T19:55:40.881412",
+      "collage": "collages/collage_1796756140643489.webp"
+    },
+    {
+      "text": "181è partit oficial per a Eric Garcia amb el Barça. Supera Cruyff (1973-1978) i Gavi (2021-2027) i ara ocupa el ➡️ 100è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "19:57",
+      "ts": "2026-12-08T19:55:41.953427",
+      "collage": "collages/collage_1796756140957403.webp"
     }
   ],
   "baseline": {
@@ -25941,9 +25955,9 @@
   "match_rival": "Manchester City",
   "proper_partit": {
     "descripcio": "Lliga de Campions · Barça - Manchester City",
-    "compte_enrere": "0d 1h 4m 20s",
-    "kickoff_ts": 1796759999
+    "compte_enrere": "0d 1h 1m 45s",
+    "kickoff_ts": 1796760000
   },
   "match_comp": "Lliga de Campions",
-  "ultima_actualitzacio": "19:55:41"
+  "ultima_actualitzacio": "19:57:41"
 }
