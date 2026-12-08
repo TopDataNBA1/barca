@@ -6192,6 +6192,13 @@
       "hora": "22:28",
       "ts": "2026-12-08T22:28:56.584102",
       "collage": "collages/collage_1796765336074326.webp"
+    },
+    {
+      "text": "11è partit de Lliga de Campions per a Bernal amb el Barça. Supera Kocsis (1959-1961), Juan Carlos (1991-1994), Witschge (1991-1993), Bogarde (1999-2000), Andersson (2001-2003), Coco (2001-2002), Thuram (2006-2008), Thiago Alcántara (2009-2013), Ibrahimović (2009-2010), Mingueza (2019-2022), Junior Firpo (2019-2021) i Gündoğan (2023-2024). Empata amb Kubala (1959-1961), Giovanni (1997-1999), Sonny Anderson (1997-1999), Ronald de Boer (1999-2000), Fernando Navarro (2000-2005), Riquelme (2002-2003), Dest (2020-2022) i Rashford (2025-2026) en el ➡️ 124è lloc històric del club a la Lliga de Campions.",
+      "tipus": "programada",
+      "hora": "22:29",
+      "ts": "2026-12-08T22:28:56.584102",
+      "collage": "collages/collage_1796765336374190.webp"
     }
   ],
   "baseline": {
@@ -26113,5 +26120,5 @@
     "kickoff_ts": 1796760141
   },
   "match_comp": "Lliga de Campions",
-  "ultima_actualitzacio": "22:28:58"
+  "ultima_actualitzacio": "22:29:58"
 }
