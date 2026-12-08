@@ -26084,12 +26084,12 @@
       }
     }
   },
-  "match_status": "U",
+  "match_status": "L",
   "match_rival": "Manchester City",
   "proper_partit": {
     "descripcio": "Lliga de Campions · Barça - Manchester City",
     "compte_enrere": "0d 0h 0m 0s",
-    "kickoff_ts": 1796760104
+    "kickoff_ts": 1796760141
   },
   "match_comp": "Lliga de Campions",
   "ultima_actualitzacio": "20:16:43"
