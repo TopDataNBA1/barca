@@ -6317,6 +6317,13 @@
       "hora": "17:49",
       "ts": "2026-12-12T17:42:00.369513",
       "collage": "collages/collage_1797093720190569.webp"
+    },
+    {
+      "text": "145è partit oficial per a Cubarsí amb el Barça. Supera Hesp (1997-2000) i ara ocupa el ➡️ 135è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "17:50",
+      "ts": "2026-12-12T17:42:00.985313",
+      "collage": "collages/collage_1797093720446487.webp"
     }
   ],
   "baseline": {
@@ -26234,9 +26241,9 @@
   "match_rival": "Malaga",
   "proper_partit": {
     "descripcio": "Lliga · Malaga - Barça",
-    "compte_enrere": "0d 0h 40m 32s",
+    "compte_enrere": "0d 0h 39m 55s",
     "kickoff_ts": 1797096600
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "17:49:03"
+  "ultima_actualitzacio": "17:50:04"
 }
