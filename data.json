@@ -6401,6 +6401,13 @@
       "hora": "18:01",
       "ts": "2026-12-12T17:42:04.055326",
       "collage": "collages/collage_1797093723823400.webp"
+    },
+    {
+      "text": "197è partit oficial per a Raphinha amb el Barça. Supera Escolà (1934-1948) i Robert (1986-1990). Empata amb Velasco (1942-1955) en el ➡️ 83è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "18:02",
+      "ts": "2026-12-12T17:42:04.625147",
+      "collage": "collages/collage_1797093724155312.webp"
     }
   ],
   "baseline": {
@@ -26318,9 +26325,9 @@
   "match_rival": "Malaga",
   "proper_partit": {
     "descripcio": "Lliga · Malaga - Barça",
-    "compte_enrere": "0d 0h 28m 49s",
+    "compte_enrere": "0d 0h 28m 12s",
     "kickoff_ts": 1797096600
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "18:01:05"
+  "ultima_actualitzacio": "18:02:05"
 }
