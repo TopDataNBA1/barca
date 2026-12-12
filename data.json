@@ -6499,6 +6499,13 @@
       "hora": "19:54",
       "ts": "2026-12-12T19:51:41.100777",
       "collage": "collages/collage_1797101500892868.webp"
+    },
+    {
+      "text": "175è partit oficial per a Balde amb el Barça. Supera Raich (1934-1945), Manchón (1950-1957) i Goikoetxea (1990-1994). Empata amb Oleguer (2001-2008) en el ➡️ 108è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "19:55",
+      "ts": "2026-12-12T19:53:33.239330",
+      "collage": "collages/collage_1797101612792057.webp"
     }
   ],
   "baseline": {
@@ -26420,5 +26427,5 @@
     "kickoff_ts": 1797096830
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "19:54:43"
+  "ultima_actualitzacio": "19:55:43"
 }
