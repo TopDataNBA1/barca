@@ -6303,6 +6303,13 @@
       "hora": "17:47",
       "ts": "2026-12-12T17:41:59.942649",
       "collage": "collages/collage_1797093719762706.webp"
+    },
+    {
+      "text": "202è partit oficial per a Koundé amb el Barça. . Ocupa el ➡️ 80è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "17:48",
+      "ts": "2026-12-12T17:42:00.369513",
+      "collage": "collages/collage_1797093719993632.webp"
     }
   ],
   "baseline": {
@@ -26220,9 +26227,9 @@
   "match_rival": "Malaga",
   "proper_partit": {
     "descripcio": "Lliga · Malaga - Barça",
-    "compte_enrere": "0d 0h 43m 0s",
+    "compte_enrere": "0d 0h 41m 46s",
     "kickoff_ts": 1797096600
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "17:47:03"
+  "ultima_actualitzacio": "17:48:03"
 }
