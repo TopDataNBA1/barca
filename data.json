@@ -6324,6 +6324,13 @@
       "hora": "17:50",
       "ts": "2026-12-12T17:42:00.985313",
       "collage": "collages/collage_1797093720446487.webp"
+    },
+    {
+      "text": "98è partit de Lliga per a Cubarsí amb el Barça. Supera Manolo (1978-1988) i Overmars (2000-2004). Empata amb Simonsen (1979-1982) en el ➡️ 136è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "17:51",
+      "ts": "2026-12-12T17:42:00.985313",
+      "collage": "collages/collage_1797093720727414.webp"
     }
   ],
   "baseline": {
@@ -26241,9 +26248,9 @@
   "match_rival": "Malaga",
   "proper_partit": {
     "descripcio": "Lliga · Malaga - Barça",
-    "compte_enrere": "0d 0h 39m 55s",
+    "compte_enrere": "0d 0h 38m 41s",
     "kickoff_ts": 1797096600
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "17:50:04"
+  "ultima_actualitzacio": "17:51:04"
 }
