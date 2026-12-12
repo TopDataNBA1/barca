@@ -6471,6 +6471,13 @@
       "hora": "19:39",
       "ts": "2026-12-12T19:38:40.849793",
       "collage": "collages/collage_1797100720636887.webp"
+    },
+    {
+      "text": "14è partit oficial per a Gabriel Jesus amb el Barça. Supera Obiols (1928-1929), Llácer (1940-1943), Pais (1961-1962), Ramoní (1969-1971), Roura (1988-1992), Korneev (1994-1995), Dugarry (1997-1998), Òscar López (2002-2004), Samper (2014-2019) i Carles Pérez (2018-2020). Empata amb Alfred Massana (1911-1916), Helguera (1932-1933), Betancourt (1942-1944), Virgós (1945-1950), Colino (1945-1948), Suco (1959-1961), Juanito (1968-1969), Romero (1970-1972), López López (1984-1988), Pinilla (1989-1992), Moreno (1995-1996), Víctor Sánchez (2007-2009), Chygrynskiy (2009-2010) i Abde (2021-2024) en el ➡️ 476è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "19:51",
+      "ts": "2026-12-12T19:51:40.518891",
+      "collage": "collages/collage_1797101499992890.webp"
     }
   ],
   "baseline": {
@@ -7982,7 +7989,7 @@
       },
       "João Pedro Cavaco Cancelo": {
         "alias": "João Cancelo",
-        "pj": 83,
+        "pj": 84,
         "g": 8,
         "inici": "2023",
         "final": "2027"
@@ -9928,7 +9935,7 @@
       },
       "Gabriel Fernando de Jesus": {
         "alias": "Gabriel Jesus",
-        "pj": 13,
+        "pj": 14,
         "g": 5,
         "inici": "2026",
         "final": "2027"
@@ -14473,7 +14480,7 @@
       },
       "João Pedro Cavaco Cancelo": {
         "alias": "João Cancelo",
-        "pj": 61,
+        "pj": 62,
         "g": 5,
         "inici": "2023",
         "final": "2027"
@@ -16447,7 +16454,7 @@
       },
       "Gabriel Fernando de Jesus": {
         "alias": "Gabriel Jesus",
-        "pj": 9,
+        "pj": 10,
         "g": 3,
         "inici": "2026",
         "final": "2027"
@@ -26392,5 +26399,5 @@
     "kickoff_ts": 1797096830
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "19:39:43"
+  "ultima_actualitzacio": "19:51:43"
 }
