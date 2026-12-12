@@ -6820,7 +6820,7 @@
       },
       "Jules Olivier Koundé": {
         "alias": "Koundé",
-        "pj": 202,
+        "pj": 201,
         "g": 11,
         "inici": "2022",
         "final": "2027"
@@ -6848,8 +6848,8 @@
       },
       "Raphael Dias Belloli": {
         "alias": "Raphinha",
-        "pj": 197,
-        "g": 101,
+        "pj": 196,
+        "g": 100,
         "inici": "2022",
         "final": "2027"
       },
@@ -6967,14 +6967,14 @@
       },
       "Eric Garcia Martret": {
         "alias": "Eric Garcia",
-        "pj": 181,
+        "pj": 180,
         "g": 8,
         "inici": "2021",
         "final": "2027"
       },
       "Pablo Martín Páez Gavira": {
         "alias": "Gavi",
-        "pj": 181,
+        "pj": 180,
         "g": 11,
         "inici": "2021",
         "final": "2027"
@@ -7030,7 +7030,7 @@
       },
       "Alejandro Balde Martínez": {
         "alias": "Balde",
-        "pj": 175,
+        "pj": 174,
         "g": 3,
         "inici": "2021",
         "final": "2027"
@@ -7156,8 +7156,8 @@
       },
       "Fermín López Marín": {
         "alias": "Fermín",
-        "pj": 155,
-        "g": 42,
+        "pj": 154,
+        "g": 41,
         "inici": "2023",
         "final": "2027"
       },
@@ -7212,7 +7212,7 @@
       },
       "Pau Cubarsí Paredes": {
         "alias": "Cubarsí",
-        "pj": 145,
+        "pj": 144,
         "g": 2,
         "inici": "2023",
         "final": "2027"
@@ -7436,7 +7436,7 @@
       },
       "Gerard Martín Langreo": {
         "alias": "Gerard Martín",
-        "pj": 113,
+        "pj": 112,
         "g": 2,
         "inici": "2024",
         "final": "2027"
@@ -7499,7 +7499,7 @@
       },
       "Daniel Olmo Carvajal": {
         "alias": "Dani Olmo",
-        "pj": 106,
+        "pj": 105,
         "g": 22,
         "inici": "2024",
         "final": "2027"
@@ -8045,7 +8045,7 @@
       },
       "Joan Garcia Pons": {
         "alias": "Joan Garcia",
-        "pj": 66,
+        "pj": 65,
         "g": 0,
         "inici": "2025",
         "final": "2027"
@@ -8325,7 +8325,7 @@
       },
       "Marc Bernal Casas": {
         "alias": "Bernal",
-        "pj": 52,
+        "pj": 51,
         "g": 5,
         "inici": "2024",
         "final": "2027"
@@ -9263,14 +9263,14 @@
       },
       "Anthony Michael Gordon": {
         "alias": "Gordon",
-        "pj": 21,
+        "pj": 20,
         "g": 6,
         "inici": "2026",
         "final": "2027"
       },
       "Karim-David Adeyemi": {
         "alias": "Adeyemi",
-        "pj": 21,
+        "pj": 20,
         "g": 5,
         "inici": "2026",
         "final": "2027"
@@ -9410,7 +9410,7 @@
       },
       "Rodrigo Hernández Cascante": {
         "alias": "Rodri",
-        "pj": 18,
+        "pj": 17,
         "g": 1,
         "inici": "2026",
         "final": "2027"
@@ -9718,7 +9718,7 @@
       },
       "Gabriel Fernando de Jesus": {
         "alias": "Gabriel Jesus",
-        "pj": 14,
+        "pj": 13,
         "g": 5,
         "inici": "2026",
         "final": "2027"
@@ -19046,15 +19046,15 @@
       },
       "Jules Olivier Koundé": {
         "alias": "Koundé",
-        "pj": 38,
+        "pj": 37,
         "g": 2,
         "inici": "2022",
         "final": "2027"
       },
       "Raphael Dias Belloli": {
         "alias": "Raphinha",
-        "pj": 38,
-        "g": 24,
+        "pj": 37,
+        "g": 23,
         "inici": "2022",
         "final": "2027"
       },
@@ -19095,8 +19095,8 @@
       },
       "Fermín López Marín": {
         "alias": "Fermín",
-        "pj": 36,
-        "g": 11,
+        "pj": 35,
+        "g": 10,
         "inici": "2023",
         "final": "2027"
       },
@@ -19144,7 +19144,7 @@
       },
       "Alejandro Balde Martínez": {
         "alias": "Balde",
-        "pj": 34,
+        "pj": 33,
         "g": 0,
         "inici": "2021",
         "final": "2027"
@@ -19165,7 +19165,7 @@
       },
       "Pablo Martín Páez Gavira": {
         "alias": "Gavi",
-        "pj": 32,
+        "pj": 31,
         "g": 1,
         "inici": "2021",
         "final": "2027"
@@ -19186,7 +19186,7 @@
       },
       "Pau Cubarsí Paredes": {
         "alias": "Cubarsí",
-        "pj": 31,
+        "pj": 30,
         "g": 0,
         "inici": "2023",
         "final": "2027"
@@ -19207,7 +19207,7 @@
       },
       "Eric Garcia Martret": {
         "alias": "Eric Garcia",
-        "pj": 30,
+        "pj": 29,
         "g": 2,
         "inici": "2021",
         "final": "2027"
@@ -19319,7 +19319,7 @@
       },
       "Gerard Martín Langreo": {
         "alias": "Gerard Martín",
-        "pj": 25,
+        "pj": 24,
         "g": 0,
         "inici": "2024",
         "final": "2027"
@@ -19333,7 +19333,7 @@
       },
       "Daniel Olmo Carvajal": {
         "alias": "Dani Olmo",
-        "pj": 24,
+        "pj": 23,
         "g": 3,
         "inici": "2024",
         "final": "2027"
@@ -19592,7 +19592,7 @@
       },
       "Joan Garcia Pons": {
         "alias": "Joan Garcia",
-        "pj": 15,
+        "pj": 14,
         "g": 0,
         "inici": "2025",
         "final": "2027"
@@ -19830,7 +19830,7 @@
       },
       "Marc Bernal Casas": {
         "alias": "Bernal",
-        "pj": 11,
+        "pj": 10,
         "g": 1,
         "inici": "2025",
         "final": "2027"
@@ -20362,7 +20362,7 @@
       },
       "Anthony Michael Gordon": {
         "alias": "Gordon",
-        "pj": 6,
+        "pj": 5,
         "g": 3,
         "inici": "2026",
         "final": "2027"
@@ -20488,21 +20488,21 @@
       },
       "Gabriel Fernando de Jesus": {
         "alias": "Gabriel Jesus",
-        "pj": 5,
+        "pj": 4,
         "g": 2,
         "inici": "2026",
         "final": "2027"
       },
       "Karim-David Adeyemi": {
         "alias": "Adeyemi",
-        "pj": 5,
+        "pj": 4,
         "g": 3,
         "inici": "2026",
         "final": "2027"
       },
       "Rodrigo Hernández Cascante": {
         "alias": "Rodri",
-        "pj": 5,
+        "pj": 4,
         "g": 0,
         "inici": "2026",
         "final": "2027"
@@ -26177,9 +26177,9 @@
   "match_status": "U",
   "match_rival": "Malaga",
   "proper_partit": {
-    "descripcio": "Lliga · Barça - Malaga",
-    "compte_enrere": "3d 19h 36m 47s",
-    "kickoff_ts": 1797096599
+    "descripcio": "Lliga · Malaga - Barça",
+    "compte_enrere": "0d 2h 56m 19s",
+    "kickoff_ts": 1797096600
   },
   "match_comp": "Lliga",
   "ultima_actualitzacio": "22:52:48"
