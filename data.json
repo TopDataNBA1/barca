@@ -6569,6 +6569,12 @@
       "hora": "20:19",
       "ts": "2026-12-12T20:19:37.895489",
       "collage": "collages/collage_1797103177683418.webp"
+    },
+    {
+      "text": "📋 12/12/2026 · LLIGA · MALAGA - BARÇA",
+      "tipus": "prioritaria",
+      "hora": "20:27",
+      "ts": "2026-12-12T20:27:15.262063"
     }
   ],
   "baseline": {
@@ -26482,13 +26488,13 @@
       }
     }
   },
-  "match_status": "L",
-  "match_rival": "Malaga",
+  "match_status": "U",
+  "match_rival": "Real Zaragoza",
   "proper_partit": {
-    "descripcio": "Lliga · Malaga - Barça",
-    "compte_enrere": "0d 0h 0m 0s",
-    "kickoff_ts": 1797096830
+    "descripcio": "Copa · Barça - Real Zaragoza",
+    "compte_enrere": "3d 0h 32m 19s",
+    "kickoff_ts": 1797364800
   },
-  "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:19:44"
+  "match_comp": "Copa",
+  "ultima_actualitzacio": "20:27:17"
 }
