@@ -6387,6 +6387,13 @@
       "hora": "17:59",
       "ts": "2026-12-12T17:42:03.415533",
       "collage": "collages/collage_1797093723196602.webp"
+    },
+    {
+      "text": "21è partit oficial per a Adeyemi amb el Barça. Supera Cabanes (1933-1935), Arana (1934-1936), Emilín (1939-1940), Ribas (1939-1940), Juanjo (1977-1979) i Davids (2003-2004). Empata amb Pinto (1959-1961), Torrent (1964-1968), Sergi (1987-1991), Okunowo (1998-2002), Adama (2013-2022) i Neto (2019-2022) en el ➡️ 423è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "18:00",
+      "ts": "2026-12-12T17:42:04.055326",
+      "collage": "collages/collage_1797093723500506.webp"
     }
   ],
   "baseline": {
@@ -26304,9 +26311,9 @@
   "match_rival": "Malaga",
   "proper_partit": {
     "descripcio": "Lliga · Malaga - Barça",
-    "compte_enrere": "0d 0h 31m 17s",
+    "compte_enrere": "0d 0h 30m 3s",
     "kickoff_ts": 1797096600
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "17:59:04"
+  "ultima_actualitzacio": "18:00:05"
 }
