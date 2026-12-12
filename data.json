@@ -6457,6 +6457,13 @@
       "hora": "19:23",
       "ts": "2026-12-12T19:23:13.767027",
       "collage": "collages/collage_1797099793616106.webp"
+    },
+    {
+      "text": "52è partit oficial per a Bernal amb el Barça. Supera Hagi (1994-1996), Aleix Vidal (2015-2018) i Gündoğan (2023-2024). Empata amb Bestit (1929-1934) en el ➡️ 291è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "19:38",
+      "ts": "2026-12-12T19:38:40.849793",
+      "collage": "collages/collage_1797100720344015.webp"
     }
   ],
   "baseline": {
@@ -8521,7 +8528,7 @@
       },
       "Marc Bernal Casas": {
         "alias": "Bernal",
-        "pj": 51,
+        "pj": 52,
         "g": 5,
         "inici": "2024",
         "final": "2027"
@@ -15012,7 +15019,7 @@
       },
       "Marc Bernal Casas": {
         "alias": "Bernal",
-        "pj": 36,
+        "pj": 37,
         "g": 2,
         "inici": "2024",
         "final": "2027"
@@ -26378,5 +26385,5 @@
     "kickoff_ts": 1797096830
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "19:23:16"
+  "ultima_actualitzacio": "19:38:43"
 }
