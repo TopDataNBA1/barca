@@ -6331,6 +6331,13 @@
       "hora": "17:51",
       "ts": "2026-12-12T17:42:00.985313",
       "collage": "collages/collage_1797093720727414.webp"
+    },
+    {
+      "text": "106è partit oficial per a Dani Olmo amb el Barça. Empata amb Coutinho (2017-2022) en el ➡️ 176è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "17:52",
+      "ts": "2026-12-12T17:42:01.587124",
+      "collage": "collages/collage_1797093721061308.webp"
     }
   ],
   "baseline": {
@@ -26248,9 +26255,9 @@
   "match_rival": "Malaga",
   "proper_partit": {
     "descripcio": "Lliga · Malaga - Barça",
-    "compte_enrere": "0d 0h 38m 41s",
-    "kickoff_ts": 1797096600
+    "compte_enrere": "0d 0h 37m 26s",
+    "kickoff_ts": 1797096599
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "17:51:04"
+  "ultima_actualitzacio": "17:52:04"
 }
