@@ -6359,6 +6359,13 @@
       "hora": "17:55",
       "ts": "2026-12-12T17:42:02.123947",
       "collage": "collages/collage_1797093721910017.webp"
+    },
+    {
+      "text": "18è partit oficial per a Rodri amb el Barça. Supera Martínez (1915-1922), Lecuona (1934-1935), Herrerita (1939-1940), Homedes (1939-1940), Aloy (1950-1954) i Estrems (1956-1960). Empata amb Amechazurra (1909-1914), Iborra (1935-1936), Vergara (1940-1941), Mir (1975-1980) i Ilaix Moriba (2020-2021) en el ➡️ 445è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "17:56",
+      "ts": "2026-12-12T17:42:02.765741",
+      "collage": "collages/collage_1797093722219917.webp"
     }
   ],
   "baseline": {
@@ -26276,9 +26283,9 @@
   "match_rival": "Malaga",
   "proper_partit": {
     "descripcio": "Lliga · Malaga - Barça",
-    "compte_enrere": "0d 0h 34m 21s",
+    "compte_enrere": "0d 0h 33m 7s",
     "kickoff_ts": 1797096599
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "17:55:04"
+  "ultima_actualitzacio": "17:56:04"
 }
