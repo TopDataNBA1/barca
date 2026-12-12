@@ -6352,6 +6352,13 @@
       "hora": "17:54",
       "ts": "2026-12-12T17:42:02.123947",
       "collage": "collages/collage_1797093721653117.webp"
+    },
+    {
+      "text": "103è partit de Lliga per a Fermín amb el Barça. Empata amb Lineker (1986-1989) en el ➡️ 132è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "17:55",
+      "ts": "2026-12-12T17:42:02.123947",
+      "collage": "collages/collage_1797093721910017.webp"
     }
   ],
   "baseline": {
@@ -26269,9 +26276,9 @@
   "match_rival": "Malaga",
   "proper_partit": {
     "descripcio": "Lliga · Malaga - Barça",
-    "compte_enrere": "0d 0h 35m 35s",
+    "compte_enrere": "0d 0h 34m 21s",
     "kickoff_ts": 1797096599
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "17:54:04"
+  "ultima_actualitzacio": "17:55:04"
 }
