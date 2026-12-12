@@ -6338,6 +6338,13 @@
       "hora": "17:52",
       "ts": "2026-12-12T17:42:01.587124",
       "collage": "collages/collage_1797093721061308.webp"
+    },
+    {
+      "text": "72è partit de Lliga per a Dani Olmo amb el Barça. Supera Mora (1970-1979), Giovanni (1996-1999), Edmílson (2004-2008) i Belletti (2004-2007). Empata amb Celades (1995-1999) i Guðjohnsen (2006-2010) en el ➡️ 178è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "17:53",
+      "ts": "2026-12-12T17:42:01.587124",
+      "collage": "collages/collage_1797093721367192.webp"
     }
   ],
   "baseline": {
@@ -26255,9 +26262,9 @@
   "match_rival": "Malaga",
   "proper_partit": {
     "descripcio": "Lliga · Malaga - Barça",
-    "compte_enrere": "0d 0h 37m 26s",
+    "compte_enrere": "0d 0h 36m 12s",
     "kickoff_ts": 1797096599
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "17:52:04"
+  "ultima_actualitzacio": "17:53:04"
 }
