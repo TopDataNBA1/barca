@@ -6408,6 +6408,13 @@
       "hora": "18:02",
       "ts": "2026-12-12T17:42:04.625147",
       "collage": "collages/collage_1797093724155312.webp"
+    },
+    {
+      "text": "138è partit de Lliga per a Raphinha amb el Barça. Empata amb Raich (1934-1945) en el ➡️ 92è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "18:03",
+      "ts": "2026-12-12T17:42:04.625147",
+      "collage": "collages/collage_1797093724438221.webp"
     }
   ],
   "baseline": {
@@ -26325,9 +26332,9 @@
   "match_rival": "Malaga",
   "proper_partit": {
     "descripcio": "Lliga · Malaga - Barça",
-    "compte_enrere": "0d 0h 28m 12s",
+    "compte_enrere": "0d 0h 26m 58s",
     "kickoff_ts": 1797096600
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "18:02:05"
+  "ultima_actualitzacio": "18:03:05"
 }
