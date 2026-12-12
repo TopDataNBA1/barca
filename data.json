@@ -6520,6 +6520,13 @@
       "hora": "20:07",
       "ts": "2026-12-12T20:07:11.151978",
       "collage": "collages/collage_1797102430738128.webp"
+    },
+    {
+      "text": "129è partit de Lliga per a Gavi amb el Barça. Empata amb Gabri (1999-2006) i Eric Garcia (2021-2027) en el ➡️ 98è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "20:08",
+      "ts": "2026-12-12T20:07:11.151978",
+      "collage": "collages/collage_1797102430976049.webp"
     }
   ],
   "baseline": {
@@ -26441,5 +26448,5 @@
     "kickoff_ts": 1797096830
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:07:14"
+  "ultima_actualitzacio": "20:08:14"
 }
