@@ -6478,6 +6478,13 @@
       "hora": "19:51",
       "ts": "2026-12-12T19:51:40.518891",
       "collage": "collages/collage_1797101499992890.webp"
+    },
+    {
+      "text": "10è partit de Lliga per a Gabriel Jesus amb el Barça. Supera Llorens (1928-1936), Trujillo (1933-1935), Villacampa (1933-1934), Bardina (1935-1940), Muntaner (1939-1940), Nieto (1941-1942), Montserrat (1942-1945), Noguera (1947-1949), Suco (1959-1961), Paredes (1968-1972), Ramoní (1969-1971), Bio (1977-1979), Angoy (1990-1996) i Damià (2004-2006). Empata amb Argemí (1935-1940), Argila (1940-1944), Marañón (1960-1964), García Castany (1968-1971), Palau (1968-1969), Romea (1969-1970) i Roura (1988-1992) en el ➡️ 466è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "19:52",
+      "ts": "2026-12-12T19:51:40.518891",
+      "collage": "collages/collage_1797101500298912.webp"
     }
   ],
   "baseline": {
@@ -7247,7 +7254,7 @@
       },
       "Alejandro Balde Martínez": {
         "alias": "Balde",
-        "pj": 174,
+        "pj": 175,
         "g": 3,
         "inici": "2021",
         "final": "2027"
@@ -13864,7 +13871,7 @@
       },
       "Alejandro Balde Martínez": {
         "alias": "Balde",
-        "pj": 119,
+        "pj": 120,
         "g": 1,
         "inici": "2021",
         "final": "2027"
@@ -26399,5 +26406,5 @@
     "kickoff_ts": 1797096830
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "19:51:43"
+  "ultima_actualitzacio": "19:52:43"
 }
