@@ -6506,6 +6506,13 @@
       "hora": "19:55",
       "ts": "2026-12-12T19:53:33.239330",
       "collage": "collages/collage_1797101612792057.webp"
+    },
+    {
+      "text": "120è partit de Lliga per a Balde amb el Barça. Supera Ramos (1976-1982), Zuviría (1977-1982) i Keita (2008-2012). Empata amb Urruti (1981-1988) en el ➡️ 113è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "19:56",
+      "ts": "2026-12-12T19:53:33.239330",
+      "collage": "collages/collage_1797101613044416.webp"
     }
   ],
   "baseline": {
@@ -26427,5 +26434,5 @@
     "kickoff_ts": 1797096830
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "19:55:43"
+  "ultima_actualitzacio": "19:56:44"
 }
