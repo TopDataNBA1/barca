@@ -6289,6 +6289,13 @@
       "hora": "17:45",
       "ts": "2026-12-12T17:41:59.437830",
       "collage": "collages/collage_1797093719254889.webp"
+    },
+    {
+      "text": "113è partit oficial per a Gerard Martín amb el Barça. Supera Flotats (1952-1960) i ara ocupa el ➡️ 167è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "17:46",
+      "ts": "2026-12-12T17:41:59.942649",
+      "collage": "collages/collage_1797093719503808.webp"
     }
   ],
   "baseline": {
@@ -26206,9 +26213,9 @@
   "match_rival": "Malaga",
   "proper_partit": {
     "descripcio": "Lliga · Malaga - Barça",
-    "compte_enrere": "0d 0h 44m 51s",
+    "compte_enrere": "0d 0h 44m 14s",
     "kickoff_ts": 1797096600
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "17:45:03"
+  "ultima_actualitzacio": "17:46:03"
 }
