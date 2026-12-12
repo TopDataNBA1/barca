@@ -6464,6 +6464,13 @@
       "hora": "19:38",
       "ts": "2026-12-12T19:38:40.849793",
       "collage": "collages/collage_1797100720344015.webp"
+    },
+    {
+      "text": "37è partit de Lliga per a Bernal amb el Barça. Supera Seminario (1964-1967), Morán (1981-1984), Maradona (1982-1984), Hagi (1994-1996), Arda Turan (2015-2018) i Gündoğan (2023-2024). Empata amb Ribelles (1957-1961), Ronaldo (1996-1997) i Alcácer (2016-2018) en el ➡️ 275è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "19:39",
+      "ts": "2026-12-12T19:38:40.849793",
+      "collage": "collages/collage_1797100720636887.webp"
     }
   ],
   "baseline": {
@@ -26385,5 +26392,5 @@
     "kickoff_ts": 1797096830
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "19:38:43"
+  "ultima_actualitzacio": "19:39:43"
 }
