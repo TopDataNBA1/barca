@@ -6415,6 +6415,20 @@
       "hora": "18:03",
       "ts": "2026-12-12T17:42:04.625147",
       "collage": "collages/collage_1797093724438221.webp"
+    },
+    {
+      "text": "⚽ 42è gol de Fermín amb el Barça. Supera Ramón (1927-1935) i Bojan (2007-2011). Empata amb Moreno (1951-1956), Simonsen (1979-1982), Alexanco (1980-1993) i Fàbregas (2011-2014) en el ➡️ 62è lloc històric del club.",
+      "tipus": "prioritaria",
+      "hora": "18:49",
+      "ts": "2026-12-12T18:49:53.194331",
+      "collage": "collages/collage_1797097792192867.webp"
+    },
+    {
+      "text": "⚽ 29è gol de Fermín a la Lliga amb el Barça. Supera Zaballa (1961-1967), Marcos Alonso (1982-1987) i Fàbregas (2011-2014). Empata amb Piqué (2008-2023) en el ➡️ 66è lloc històric del club a la Lliga.",
+      "tipus": "prioritaria",
+      "hora": "18:49",
+      "ts": "2026-12-12T18:49:53.194331",
+      "collage": "collages/collage_1797097793000276.webp"
     }
   ],
   "baseline": {
@@ -7311,7 +7325,7 @@
       "Fermín López Marín": {
         "alias": "Fermín",
         "pj": 155,
-        "g": 41,
+        "g": 42,
         "inici": "2023",
         "final": "2027"
       },
@@ -13914,7 +13928,7 @@
       "Fermín López Marín": {
         "alias": "Fermín",
         "pj": 103,
-        "g": 28,
+        "g": 29,
         "inici": "2023",
         "final": "2027"
       },
@@ -26336,5 +26350,5 @@
     "kickoff_ts": 1797096830
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "18:03:05"
+  "ultima_actualitzacio": "18:49:57"
 }
