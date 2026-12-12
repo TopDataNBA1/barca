@@ -6373,6 +6373,20 @@
       "hora": "17:57",
       "ts": "2026-12-12T17:42:02.765741",
       "collage": "collages/collage_1797093722540813.webp"
+    },
+    {
+      "text": "21è partit oficial per a Gordon amb el Barça. Supera Cabanes (1933-1935), Arana (1934-1936), Emilín (1939-1940), Ribas (1939-1940), Juanjo (1977-1979) i Davids (2003-2004). Empata amb Pinto (1959-1961), Torrent (1964-1968), Sergi (1987-1991), Okunowo (1998-2002), Adama (2013-2022) i Neto (2019-2022) en el ➡️ 423è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "17:58",
+      "ts": "2026-12-12T17:42:03.415533",
+      "collage": "collages/collage_1797093722859710.webp"
+    },
+    {
+      "text": "16è partit de Lliga per a Gordon amb el Barça. Supera García (1928-1930), Diego (1929-1932), Arana (1934-1936), Pagès (1934-1936), Ribas (1939-1940), Florencio (1947-1949), Eskurza (1994-1995), Dutruel (2000-2002), Sorín (2002-2003) i Malcom (2018-2019). Empata amb Uriach (1928-1931), Lecuona (1934-1935), Iborra (1935-1936), Emilín (1939-1940), Aloy (1950-1954), Moll (1954-1956), Pinto (1959-1961), Cubilla (1961-1964) i Cuenca (2011-2014) en el ➡️ 408è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "17:59",
+      "ts": "2026-12-12T17:42:03.415533",
+      "collage": "collages/collage_1797093723196602.webp"
     }
   ],
   "baseline": {
@@ -26290,9 +26304,9 @@
   "match_rival": "Malaga",
   "proper_partit": {
     "descripcio": "Lliga · Malaga - Barça",
-    "compte_enrere": "0d 0h 32m 31s",
+    "compte_enrere": "0d 0h 31m 17s",
     "kickoff_ts": 1797096600
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "17:57:04"
+  "ultima_actualitzacio": "17:59:04"
 }
