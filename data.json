@@ -6659,6 +6659,13 @@
       "hora": "20:53",
       "ts": "2026-12-15T20:42:25.230960",
       "collage": "collages/collage_1797363745020028.webp"
+    },
+    {
+      "text": "183è partit oficial per a Gavi amb el Barça. Supera Marcos Alonso (1982-1987). Empata amb Neeskens (1974-1979) i Urruti (1981-1988) en el ➡️ 97è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "20:54",
+      "ts": "2026-12-15T20:42:25.804542",
+      "collage": "collages/collage_1797363745300629.webp"
     }
   ],
   "baseline": {
@@ -26576,9 +26583,9 @@
   "match_rival": "Real Zaragoza",
   "proper_partit": {
     "descripcio": "Copa · Real Zaragoza - Barça",
-    "compte_enrere": "0d 0h 5m 48s",
+    "compte_enrere": "0d 0h 5m 11s",
     "kickoff_ts": 1797364799
   },
   "match_comp": "Copa",
-  "ultima_actualitzacio": "20:53:26"
+  "ultima_actualitzacio": "20:54:26"
 }
