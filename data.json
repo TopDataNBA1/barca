@@ -6715,6 +6715,13 @@
       "hora": "21:01",
       "ts": "2026-12-15T20:42:27.636689",
       "collage": "collages/collage_1797363747427014.webp"
+    },
+    {
+      "text": "23è partit oficial per a Adeyemi amb el Barça. Supera Peris (1908-1916), Salas (1933-1935), Oliveros (1967-1969), Dutruel (2000-2002) i Gordon (2026-2027). Empata amb Corró (1943-1951), Julián Rubio (1979-1981), Déhu (1999-2000), Cáceres (2008-2009) i Deulofeu (2010-2018) en el ➡️ 414è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "21:02",
+      "ts": "2026-12-15T20:42:28.227752",
+      "collage": "collages/collage_1797363747732490.webp"
     }
   ],
   "baseline": {
@@ -26628,7 +26635,7 @@
       }
     }
   },
-  "match_status": "U",
+  "match_status": "L",
   "match_rival": "Real Zaragoza",
   "proper_partit": {
     "descripcio": "Copa · Real Zaragoza - Barça",
@@ -26636,5 +26643,5 @@
     "kickoff_ts": 1797364896
   },
   "match_comp": "Copa",
-  "ultima_actualitzacio": "21:01:27"
+  "ultima_actualitzacio": "21:02:27"
 }
