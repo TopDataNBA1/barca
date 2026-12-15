@@ -6596,6 +6596,13 @@
       "hora": "20:44",
       "ts": "2026-12-15T20:42:21.250669",
       "collage": "collages/collage_1797363740750670.webp"
+    },
+    {
+      "text": "14è partit de Copa per a Balde amb el Barça. Supera Pesudo (1961-1963), Mendonça (1966-1968), Simonsen (1979-1982), Periko Alonso (1982-1985), Serna (1988-1992), Dani (1999-2003), Ronaldinho (2003-2008), Jorquera (2005-2009), Rafinha (2011-2019), Mathieu (2014-2017), André Gomes (2016-2018), Raphinha (2022-2027), Cubarsí (2023-2027) i Fermín (2023-2027). Empata amb García (1925-1929), Calo (1944-1950), Moreno (1952-1955), Martí Filosia (1967-1974), Albaladejo (1974-1981), Ramos (1976-1981), Oleguer (2003-2008), Montoya (2010-2015) i Aleix Vidal (2015-2018) en el ➡️ 178è lloc històric del club a la Copa.",
+      "tipus": "programada",
+      "hora": "20:45",
+      "ts": "2026-12-15T20:42:21.250669",
+      "collage": "collages/collage_1797363741046574.webp"
     }
   ],
   "baseline": {
@@ -26513,9 +26520,9 @@
   "match_rival": "Real Zaragoza",
   "proper_partit": {
     "descripcio": "Copa · Real Zaragoza - Barça",
-    "compte_enrere": "0d 0h 15m 40s",
+    "compte_enrere": "0d 0h 14m 26s",
     "kickoff_ts": 1797364800
   },
   "match_comp": "Copa",
-  "ultima_actualitzacio": "20:44:25"
+  "ultima_actualitzacio": "20:45:25"
 }
