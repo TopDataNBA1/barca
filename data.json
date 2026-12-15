@@ -6610,6 +6610,13 @@
       "hora": "20:46",
       "ts": "2026-12-15T20:42:21.814589",
       "collage": "collages/collage_1797363741325639.webp"
+    },
+    {
+      "text": "15è partit de Copa per a Eric Garcia amb el Barça. Supera García (1925-1929), Calo (1944-1950), Moreno (1952-1955), Martí Filosia (1967-1974), Albaladejo (1974-1981), Ramos (1976-1981), Oleguer (2003-2008), Montoya (2010-2015) i Aleix Vidal (2015-2018). Empata amb Vinyals (1915-1926), Llorens (1926-1933), Vantolrà (1933-1936), Cayetano Ré (1962-1965), Pujol (1964-1972), Pichi Alonso (1982-1986), Clos (1983-1988), Busquets (1990-1998), Gabri (1999-2006) i Saviola (2001-2007) en el ➡️ 168è lloc històric del club a la Copa.",
+      "tipus": "programada",
+      "hora": "20:47",
+      "ts": "2026-12-15T20:42:21.814589",
+      "collage": "collages/collage_1797363741621937.webp"
     }
   ],
   "baseline": {
@@ -26527,9 +26534,9 @@
   "match_rival": "Real Zaragoza",
   "proper_partit": {
     "descripcio": "Copa · Real Zaragoza - Barça",
-    "compte_enrere": "0d 0h 13m 12s",
+    "compte_enrere": "0d 0h 12m 35s",
     "kickoff_ts": 1797364800
   },
   "match_comp": "Copa",
-  "ultima_actualitzacio": "20:46:26"
+  "ultima_actualitzacio": "20:47:26"
 }
