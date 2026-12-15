@@ -6631,6 +6631,13 @@
       "hora": "20:49",
       "ts": "2026-12-15T20:42:22.416330",
       "collage": "collages/collage_1797363742199959.webp"
+    },
+    {
+      "text": "204è partit oficial per a Koundé amb el Barça. Supera Pereda (1961-1969) i ara ocupa el ➡️ 79è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "20:50",
+      "ts": "2026-12-15T20:42:23.205793",
+      "collage": "collages/collage_1797363742477104.webp"
     }
   ],
   "baseline": {
@@ -26548,9 +26555,9 @@
   "match_rival": "Real Zaragoza",
   "proper_partit": {
     "descripcio": "Copa · Real Zaragoza - Barça",
-    "compte_enrere": "0d 0h 10m 7s",
+    "compte_enrere": "0d 0h 8m 53s",
     "kickoff_ts": 1797364800
   },
   "match_comp": "Copa",
-  "ultima_actualitzacio": "20:49:26"
+  "ultima_actualitzacio": "20:50:26"
 }
