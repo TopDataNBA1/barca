@@ -6638,6 +6638,13 @@
       "hora": "20:50",
       "ts": "2026-12-15T20:42:23.205793",
       "collage": "collages/collage_1797363742477104.webp"
+    },
+    {
+      "text": "19è partit de Copa per a Koundé amb el Barça. Supera Parera (1925-1933), Balmanya (1935-1944), Bravo (1940-1946), Gonzalvo II (1944-1950), Rodri (1958-1963), Quini (1980-1984), Calderé (1984-1988), Cocu (1998-2004), Frank de Boer (1998-2003), Sylvinho (2005-2009) i Keita (2008-2012). Empata amb Franco (1934-1942), Valle (1941-1949), Zuviría (1977-1981), Koeman (1989-1995), Laudrup (1989-1994), Thiago Alcántara (2009-2013), Pedri (2020-2027) i Araújo (2020-2026) en el ➡️ 129è lloc històric del club a la Copa.",
+      "tipus": "programada",
+      "hora": "20:51",
+      "ts": "2026-12-15T20:42:23.205793",
+      "collage": "collages/collage_1797363742993985.webp"
     }
   ],
   "baseline": {
@@ -26555,9 +26562,9 @@
   "match_rival": "Real Zaragoza",
   "proper_partit": {
     "descripcio": "Copa · Real Zaragoza - Barça",
-    "compte_enrere": "0d 0h 8m 53s",
-    "kickoff_ts": 1797364800
+    "compte_enrere": "0d 0h 8m 16s",
+    "kickoff_ts": 1797364799
   },
   "match_comp": "Copa",
-  "ultima_actualitzacio": "20:50:26"
+  "ultima_actualitzacio": "20:51:26"
 }
