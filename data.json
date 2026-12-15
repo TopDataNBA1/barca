@@ -6841,6 +6841,12 @@
       "hora": "22:45",
       "ts": "2026-12-15T22:43:06.704948",
       "collage": "collages/collage_1797370986499794.webp"
+    },
+    {
+      "text": "📋 15/12/2026 · COPA · REAL ZARAGOZA - BARÇA",
+      "tipus": "prioritaria",
+      "hora": "22:53",
+      "ts": "2026-12-15T22:53:12.962408"
     }
   ],
   "baseline": {
@@ -26754,13 +26760,13 @@
       }
     }
   },
-  "match_status": "L",
-  "match_rival": "Real Zaragoza",
+  "match_status": "U",
+  "match_rival": "Real Sociedad",
   "proper_partit": {
-    "descripcio": "Copa · Real Zaragoza - Barça",
-    "compte_enrere": "0d 0h 0m 0s",
-    "kickoff_ts": 1797364896
+    "descripcio": "Lliga · Barça - Real Sociedad",
+    "compte_enrere": "3d 22h 6m 21s",
+    "kickoff_ts": 1797710400
   },
-  "match_comp": "Copa",
-  "ultima_actualitzacio": "22:45:32"
+  "match_comp": "Lliga",
+  "ultima_actualitzacio": "22:53:17"
 }
