@@ -6582,6 +6582,20 @@
       "hora": "20:42",
       "ts": "2026-12-15T20:42:20.674921",
       "collage": "collages/collage_1797363740107982.webp"
+    },
+    {
+      "text": "5è partit de Copa per a Joan Garcia amb el Barça. Supera Arsenio Comamala (1908-1911), Carlos Comamala (1908-1911), Charles Wallace (1908-1911), Rodríguez (1909-1912), Baonza (1915-1919), Bau (1915-1916), Mallorquí (1915-1916), Vidal (1928-1929), Font (1929-1932), Diego (1930-1932), Rafa (1931-1936), Emilín (1939-1940), Riera (1939-1940), Santacatalina (1939-1940), Llácer (1940-1942), Sierra (1942-1943), Basilio (1943-1945), Quique (1944-1945), Navarro (1946-1950), Marcos Aurelio (1948-1949), Areta II (1953-1955), Vicente (1961-1964), Szalay (1961-1962), Rusky (1973-1975), Marinho (1974-1975), Amarillo (1976-1978), Canito (1979-1981), Cristóbal (1987-1988), Unzué (1988-1990), Moreno (1995-1996), Prosinečki (1995-1996), Blanc (1996-1997), Ronaldo (1996-1997), Larsson (2004-2006), Van Bommel (2005-2006), Arnaiz (2017-2018), Neto (2019-2022), Dest (2020-2022), Pablo Torre (2022-2025) i Rashford (2025-2026). Empata amb Bru (1908-1916), Berdié (1911-1913), Irizar (1911-1913), Blanco (1918-1919), Lakatos (1918-1919), Obiols (1928-1929), Font (1932-1934), Arana (1934-1935), Berkessy (1934-1935), Galvany (1939-1940), Ribas (1939-1940), Corró (1943-1945), Valverde (1988-1990), Witschge (1991-1993), Kodro (1995-1996), Vítor Baía (1996-1998), Petit (2000-2001), Giovani dos Santos (2007-2008), Fontàs (2009-2012), Douglas (2014-2016), Trincão (2020-2021), Casadó (2022-2026), Marcos Alonso (2022-2023), Kessié (2022-2023) i Szczęsny (2024-2027) en el ➡️ 342è lloc històric del club a la Copa.",
+      "tipus": "programada",
+      "hora": "20:43",
+      "ts": "2026-12-15T20:42:20.674921",
+      "collage": "collages/collage_1797363740457998.webp"
+    },
+    {
+      "text": "177è partit oficial per a Balde amb el Barça. Supera Biosca (1950-1959) i Luis Suárez (1953-1961). Empata amb Bosch (1951-1959) en el ➡️ 105è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "20:44",
+      "ts": "2026-12-15T20:42:21.250669",
+      "collage": "collages/collage_1797363740750670.webp"
     }
   ],
   "baseline": {
@@ -26499,9 +26513,9 @@
   "match_rival": "Real Zaragoza",
   "proper_partit": {
     "descripcio": "Copa · Real Zaragoza - Barça",
-    "compte_enrere": "0d 0h 18m 38s",
+    "compte_enrere": "0d 0h 15m 40s",
     "kickoff_ts": 1797364800
   },
   "match_comp": "Copa",
-  "ultima_actualitzacio": "20:42:25"
+  "ultima_actualitzacio": "20:44:25"
 }
