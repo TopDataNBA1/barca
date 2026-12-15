@@ -6806,6 +6806,13 @@
       "hora": "22:34",
       "ts": "2026-12-15T22:34:24.250114",
       "collage": "collages/collage_1797370463293864.webp"
+    },
+    {
+      "text": "11è partit de Copa per a Gerard Martín amb el Barça. Supera Nicolau (1948-1951), Ribelles (1958-1961), Camps (1962-1963), Carreño (1973-1978), Fortes (1975-1978), Paco Martínez (1978-1982), Estella (1979-1982), López Rekarte (1988-1991), Milla (1988-1990), De la Peña (1995-2001), Popescu (1995-1997), Giovanni (1996-1999), Ronald de Boer (1998-2000), Eto'o (2004-2009), Edmílson (2005-2008), Yaya Touré (2007-2010), Munir (2014-2019), Vidal (2018-2020), Arthur (2018-2020) i Ansu Fati (2019-2025). Empata amb Uriach (1928-1930), Dueñas (1970-1972), Tomé (1973-1976), Landaburu (1979-1982), Rojo (1983-1985), Archibald (1984-1986), Lineker (1986-1989), Roger (1995-1999), Pizzi (1996-1998), Gerard (2000-2004), Giuly (2004-2007), Zambrotta (2006-2008), Milito (2007-2011), Maxwell (2009-2012), Villa (2010-2013), Aleñá (2015-2019), Vermaelen (2015-2019), Coutinho (2017-2019), Gavi (2021-2027) i Lamine Yamal (2023-2027) en el ➡️ 212è lloc històric del club a la Copa.",
+      "tipus": "programada",
+      "hora": "22:35",
+      "ts": "2026-12-15T22:34:24.250114",
+      "collage": "collages/collage_1797370464030765.webp"
     }
   ],
   "baseline": {
@@ -26727,5 +26734,5 @@
     "kickoff_ts": 1797364896
   },
   "match_comp": "Copa",
-  "ultima_actualitzacio": "22:34:26"
+  "ultima_actualitzacio": "22:35:26"
 }
