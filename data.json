@@ -6617,6 +6617,13 @@
       "hora": "20:47",
       "ts": "2026-12-15T20:42:21.814589",
       "collage": "collages/collage_1797363741621937.webp"
+    },
+    {
+      "text": "85è partit oficial per a João Cancelo amb el Barça. Supera Guzmán (1927-1935). Empata amb Goiburu (1929-1934), Pichi Alonso (1982-1986), López Rekarte (1988-1991), Dani (1999-2004) i Zambrotta (2006-2008) en el ➡️ 210è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "20:48",
+      "ts": "2026-12-15T20:42:22.416330",
+      "collage": "collages/collage_1797363741895656.webp"
     }
   ],
   "baseline": {
@@ -26534,9 +26541,9 @@
   "match_rival": "Real Zaragoza",
   "proper_partit": {
     "descripcio": "Copa · Real Zaragoza - Barça",
-    "compte_enrere": "0d 0h 12m 35s",
+    "compte_enrere": "0d 0h 11m 21s",
     "kickoff_ts": 1797364800
   },
   "match_comp": "Copa",
-  "ultima_actualitzacio": "20:47:26"
+  "ultima_actualitzacio": "20:48:26"
 }
