@@ -6652,6 +6652,13 @@
       "hora": "20:52",
       "ts": "2026-12-15T20:42:25.230960",
       "collage": "collages/collage_1797363743636580.webp"
+    },
+    {
+      "text": "1r partit de Copa per a Fariñas amb el Barça. Empata amb Haeck (1908-1909), Morris (1908-1909), Normand (1908-1909), Quirante (1908-1909), Pattullo (1910-1911), Berrondo (1912-1913), Homs (1921-1922), Martínez-Sagi (1921-1922), Blanco (1923-1924), Hospital (1925-1928), Parera II (1925-1926), García (1929-1930), Roig (1930-1931), Artigas (1932-1933), Espuny (1933-1934), Lecuona (1934-1935), Pagès (1934-1935), Barceló (1935-1936), Torredeflot (1935-1936), Garcerán (1939-1940), Muntaner (1939-1940), Argila (1941-1942), Betancourt (1942-1943), Valero (1943-1944), Riba (1944-1945), Colino (1945-1946), Vendrell (1945-1946), Cerveró (1948-1949), Isal (1948-1949), Noguera (1948-1949), Serratusell (1948-1949), Torra (1948-1949), Szegedi (1950-1951), Maristany (1952-1953), Calvet (1954-1955), Medrano (1959-1960), Endériz (1966-1967), Borràs (1967-1968), Pellicer (1967-1968), García Castany (1969-1970), Barrios (1972-1973), Cortés (1972-1973), Laredo (1972-1973), Mas (1972-1973), Mir (1976-1977), Roberto Dinamite (1979-1980), Angoy (1990-1996), Roura (1990-1991), Christiansen (1992-1993), Maqueda (1992-1993), Ekelund (1993-1994), Escaich (1994-1995), José Mari (1994-1995), Sánchez Jara (1994-1995), Toni Velamazán (1995-1996), Bermudo (2000-2001), Dutruel (2000-2001), Trashorras (2001-2002), Enke (2002-2003), Mendieta (2002-2003), Riquelme (2002-2003), Rubén (2003-2005), Oriol Riera (2003-2004), Ros (2003-2004), Cristian (2004-2006), Damià (2004-2005), Verdú (2004-2005), Jordi Gómez (2005-2006), Oier Olazábal (2007-2014), Abraham (2008-2009), Soriano (2009-2010), Gai Assulin (2009-2010), Planas (2012-2013), Dongou (2013-2014), Ié (2014-2015), Halilović (2014-2015), Cámara (2015-2016), Borja López (2016-2017), Carbonell (2016-2017), Cardona (2016-2017), Nili (2016-2017), David Costas (2017-2018), Cucurella (2017-2018), Yerry Mina (2017-2018), Carles Pérez (2018-2020), Cuenca (2018-2019), Boateng (2018-2019), De la Fuente (2020-2021), Pjanić (2020-2021), Abde (2021-2022), Akhomach (2021-2022), Álvaro Sanz (2021-2022), Alarcón (2022-2023), Memphis (2022-2023), Domínguez (2024-2025), Toni Fernández (2024-2025), Bardghji (2025-2026) i Torrents (2025-2026) en el ➡️ 532è lloc històric del club a la Copa.",
+      "tipus": "programada",
+      "hora": "20:53",
+      "ts": "2026-12-15T20:42:25.230960",
+      "collage": "collages/collage_1797363745020028.webp"
     }
   ],
   "baseline": {
@@ -26569,9 +26576,9 @@
   "match_rival": "Real Zaragoza",
   "proper_partit": {
     "descripcio": "Copa · Real Zaragoza - Barça",
-    "compte_enrere": "0d 0h 7m 2s",
+    "compte_enrere": "0d 0h 5m 48s",
     "kickoff_ts": 1797364799
   },
   "match_comp": "Copa",
-  "ultima_actualitzacio": "20:52:26"
+  "ultima_actualitzacio": "20:53:26"
 }
