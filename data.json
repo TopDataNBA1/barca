@@ -6799,6 +6799,13 @@
       "hora": "22:09",
       "ts": "2026-12-15T22:06:30.703809",
       "collage": "collages/collage_1797368790491796.webp"
+    },
+    {
+      "text": "115è partit oficial per a Gerard Martín amb el Barça. Supera Cayetano Ré (1961-1966) i Guðjohnsen (2006-2010). Empata amb Zabalo (1929-1945) en el ➡️ 164è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "22:34",
+      "ts": "2026-12-15T22:34:24.250114",
+      "collage": "collages/collage_1797370463293864.webp"
     }
   ],
   "baseline": {
@@ -7960,7 +7967,7 @@
       },
       "Gerard Martín Langreo": {
         "alias": "Gerard Martín",
-        "pj": 114,
+        "pj": 115,
         "g": 2,
         "inici": "2024",
         "final": "2027"
@@ -23765,7 +23772,7 @@
       },
       "Gerard Martín Langreo": {
         "alias": "Gerard Martín",
-        "pj": 10,
+        "pj": 11,
         "g": 0,
         "inici": "2024",
         "final": "2027"
@@ -26720,5 +26727,5 @@
     "kickoff_ts": 1797364896
   },
   "match_comp": "Copa",
-  "ultima_actualitzacio": "22:09:31"
+  "ultima_actualitzacio": "22:34:26"
 }
