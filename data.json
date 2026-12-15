@@ -6701,6 +6701,13 @@
       "hora": "20:59",
       "ts": "2026-12-15T20:42:27.039543",
       "collage": "collages/collage_1797363746827043.webp"
+    },
+    {
+      "text": "16è partit oficial per a Gabriel Jesus amb el Barça. Supera Vinyals (1915-1926), Saló (1930-1941), Valero (1943-1947), Florencio (1947-1949), Marañón (1960-1964), Nayim (1985-1988), José Mari (1994-1995), Toni Velamazán (1995-1996), Sorín (2002-2003) i Espart (2025-2027). Empata amb Forns (1908-1913), Surroca (1921-1926), Pagès (1934-1936), Argemí (1935-1940), Badenes (1946-1949), Moll (1954-1956), García Castany (1968-1971), Fontàs (2008-2013) i Vitor Roque (2023-2024) en el ➡️ 457è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "21:00",
+      "ts": "2026-12-15T20:42:27.636689",
+      "collage": "collages/collage_1797363747132433.webp"
     }
   ],
   "baseline": {
@@ -26618,9 +26625,9 @@
   "match_rival": "Real Zaragoza",
   "proper_partit": {
     "descripcio": "Copa · Real Zaragoza - Barça",
-    "compte_enrere": "0d 0h 0m 52s",
-    "kickoff_ts": 1797364800
+    "compte_enrere": "0d 0h 0m 0s",
+    "kickoff_ts": 1797364822
   },
   "match_comp": "Copa",
-  "ultima_actualitzacio": "20:59:27"
+  "ultima_actualitzacio": "21:00:27"
 }
