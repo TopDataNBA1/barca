@@ -6694,6 +6694,13 @@
       "hora": "20:58",
       "ts": "2026-12-15T20:42:27.039543",
       "collage": "collages/collage_1797363746530799.webp"
+    },
+    {
+      "text": "9è partit de Copa per a Dani Olmo amb el Barça. Supera Amechazurra (1909-1913), Alfred Massana (1911-1916), Coma (1918-1924), Zamora (1919-1922), Pascual (1923-1924), Morera (1933-1935), Czibor (1958-1961), Vidal I (1963-1967), Bogarde (1997-2000), Zenden (1998-2001), Reina (2000-2002), Motta (2001-2007) i Hleb (2008-2009). Empata amb Forns (1908-1913), Reguera (1915-1919), Gràcia (1921-1924), Enrique Fernández (1934-1936), Gracia (1939-1942), Zabala (1941-1942), Elias (1943-1948), Aldecoa (1950-1952), Vila (1951-1953), Garay (1960-1965), Heredia (1974-1979), Maradona (1982-1984), Pedraza (1985-1988), Aloísio (1988-1990), Celades (1995-1998), Overmars (2000-2004), Alfonso (2000-2002), Deco (2005-2008), Ezquerro (2005-2008), Henry (2007-2010), Jonathan dos Santos (2009-2013), Arda Turan (2015-2017) i Griezmann (2019-2021) en el ➡️ 253è lloc històric del club a la Copa.",
+      "tipus": "programada",
+      "hora": "20:59",
+      "ts": "2026-12-15T20:42:27.039543",
+      "collage": "collages/collage_1797363746827043.webp"
     }
   ],
   "baseline": {
@@ -26611,9 +26618,9 @@
   "match_rival": "Real Zaragoza",
   "proper_partit": {
     "descripcio": "Copa · Real Zaragoza - Barça",
-    "compte_enrere": "0d 0h 1m 29s",
+    "compte_enrere": "0d 0h 0m 52s",
     "kickoff_ts": 1797364800
   },
   "match_comp": "Copa",
-  "ultima_actualitzacio": "20:58:27"
+  "ultima_actualitzacio": "20:59:27"
 }
