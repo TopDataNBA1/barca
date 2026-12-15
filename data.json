@@ -6687,6 +6687,13 @@
       "hora": "20:57",
       "ts": "2026-12-15T20:42:26.437605",
       "collage": "collages/collage_1797363746219469.webp"
+    },
+    {
+      "text": "108è partit oficial per a Dani Olmo amb el Barça. Supera Giovanni (1996-1999). Empata amb Samitier (1919-1932), Heredia (1974-1980), Roger (1994-1999) i Christensen (2022-2027) en el ➡️ 171è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "20:58",
+      "ts": "2026-12-15T20:42:27.039543",
+      "collage": "collages/collage_1797363746530799.webp"
     }
   ],
   "baseline": {
@@ -26604,9 +26611,9 @@
   "match_rival": "Real Zaragoza",
   "proper_partit": {
     "descripcio": "Copa · Real Zaragoza - Barça",
-    "compte_enrere": "0d 0h 2m 43s",
+    "compte_enrere": "0d 0h 1m 29s",
     "kickoff_ts": 1797364800
   },
   "match_comp": "Copa",
-  "ultima_actualitzacio": "20:57:27"
+  "ultima_actualitzacio": "20:58:27"
 }
