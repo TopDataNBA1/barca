@@ -6757,6 +6757,13 @@
       "hora": "21:14",
       "ts": "2026-12-15T21:13:58.420093",
       "collage": "collages/collage_1797365638215701.webp"
+    },
+    {
+      "text": "⚽ 9è gol de Gabriel Jesus amb el Barça. Supera Sampedro (1955-1959), Vicente (1961-1966), Luis García (1997-2004), Ezquerro (2005-2008), Denis Suárez (2016-2019), Eric Garcia (2021-2027) i João Cancelo (2023-2027). Empata amb Gràcia (1921-1924), Herrerita (1939-1940), Eladio (1962-1972), Barrios (1972-1974), Periko Alonso (1982-1985), Goikoetxea (1990-1994), Gerard (2000-2005) i Paulinho (2017-2018) en el ➡️ 194è lloc històric del club.",
+      "tipus": "prioritaria",
+      "hora": "21:45",
+      "ts": "2026-12-15T21:45:28.284158",
+      "collage": "collages/collage_1797367527759176.webp"
     }
   ],
   "baseline": {
@@ -10033,7 +10040,7 @@
       "Gabriel Fernando de Jesus": {
         "alias": "Gabriel Jesus",
         "pj": 16,
-        "g": 8,
+        "g": 9,
         "inici": "2026",
         "final": "2027"
       },
@@ -26678,5 +26685,5 @@
     "kickoff_ts": 1797364896
   },
   "match_comp": "Copa",
-  "ultima_actualitzacio": "21:14:04"
+  "ultima_actualitzacio": "21:45:31"
 }
