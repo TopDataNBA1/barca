@@ -7085,6 +7085,13 @@
       "hora": "22:42",
       "ts": "2026-12-19T22:41:03.580356",
       "collage": "collages/collage_1797716463398424.webp"
+    },
+    {
+      "text": "16è partit oficial per a Espart amb el Barça. Supera Vinyals (1915-1926), Saló (1930-1941), Valero (1943-1947), Florencio (1947-1949), Marañón (1960-1964), Nayim (1985-1988), José Mari (1994-1995), Toni Velamazán (1995-1996) i Sorín (2002-2003). Empata amb Forns (1908-1913), Surroca (1921-1926), Pagès (1934-1936), Argemí (1935-1940), Badenes (1946-1949), Moll (1954-1956), García Castany (1968-1971), Fontàs (2008-2013), Vitor Roque (2023-2024) i Gabriel Jesus (2026-2027) en el ➡️ 457è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "22:43",
+      "ts": "2026-12-19T22:41:04.298123",
+      "collage": "collages/collage_1797716463762841.webp"
     }
   ],
   "baseline": {
@@ -27069,5 +27076,5 @@
     "kickoff_ts": 1797711229
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "22:42:04"
+  "ultima_actualitzacio": "22:43:04"
 }
