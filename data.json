@@ -7127,6 +7127,12 @@
       "hora": "23:00",
       "ts": "2026-12-19T22:59:06.696874",
       "collage": "collages/collage_1797717546489940.webp"
+    },
+    {
+      "text": "📋 19/12/2026 · LLIGA · BARÇA - REAL SOCIEDAD",
+      "tipus": "prioritaria",
+      "hora": "23:04",
+      "ts": "2026-12-19T23:04:15.138747"
     }
   ],
   "baseline": {
@@ -27103,13 +27109,13 @@
       }
     }
   },
-  "match_status": "L",
-  "match_rival": "Real Sociedad",
+  "match_status": "U",
+  "match_rival": "Espanyol",
   "proper_partit": {
-    "descripcio": "Lliga · Barça - Real Sociedad",
-    "compte_enrere": "0d 0h 0m 0s",
-    "kickoff_ts": 1797711229
+    "descripcio": "Lliga · Barça - Espanyol",
+    "compte_enrere": "13d 21h 55m 17s",
+    "kickoff_ts": 1798919999
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "23:00:10"
+  "ultima_actualitzacio": "23:04:15"
 }
