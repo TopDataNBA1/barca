@@ -6903,6 +6903,13 @@
       "hora": "19:59",
       "ts": "2026-12-19T19:52:59.298955",
       "collage": "collages/collage_1797706379131930.webp"
+    },
+    {
+      "text": "147è partit oficial per a Cubarsí amb el Barça. Supera Foncho (1960-1967). Empata amb Motta (2001-2007) en el ➡️ 133è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "20:00",
+      "ts": "2026-12-19T19:52:59.812801",
+      "collage": "collages/collage_1797706379375527.webp"
     }
   ],
   "baseline": {
@@ -26883,9 +26890,9 @@
   "match_rival": "Real Sociedad",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Real Sociedad",
-    "compte_enrere": "0d 1h 0m 10s",
+    "compte_enrere": "0d 0h 58m 56s",
     "kickoff_ts": 1797710400
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "19:59:58"
+  "ultima_actualitzacio": "20:00:58"
 }
