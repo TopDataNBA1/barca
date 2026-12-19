@@ -6938,6 +6938,13 @@
       "hora": "20:04",
       "ts": "2026-12-19T19:53:00.948224",
       "collage": "collages/collage_1797706380469362.webp"
+    },
+    {
+      "text": "104è partit de Lliga per a Fermín amb el Barça. Supera Lineker (1986-1989). Empata amb Moratalla (1981-1988) i Bojan (2007-2011) en el ➡️ 130è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "20:05",
+      "ts": "2026-12-19T19:53:00.948224",
+      "collage": "collages/collage_1797706380758285.webp"
     }
   ],
   "baseline": {
@@ -26918,9 +26925,9 @@
   "match_rival": "Real Sociedad",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Real Sociedad",
-    "compte_enrere": "0d 0h 54m 37s",
+    "compte_enrere": "0d 0h 53m 23s",
     "kickoff_ts": 1797710400
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:04:59"
+  "ultima_actualitzacio": "20:05:59"
 }
