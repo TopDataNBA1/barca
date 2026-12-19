@@ -6959,6 +6959,13 @@
       "hora": "20:07",
       "ts": "2026-12-19T19:53:01.657047",
       "collage": "collages/collage_1797706381432119.webp"
+    },
+    {
+      "text": "24è partit oficial per a Gordon amb el Barça. Supera Corró (1943-1951), Julián Rubio (1979-1981), Déhu (1999-2000), Cáceres (2008-2009) i Deulofeu (2010-2018). Empata amb Santos (1933-1934), Quique (1943-1950), Sagrera (1947-1951), Cos (1972-1976), Quique Estebaranz (1993-1994), Jorquera (2003-2009), Malcom (2018-2019) i Aubameyang (2021-2023) en el ➡️ 406è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "20:08",
+      "ts": "2026-12-19T19:53:02.246885",
+      "collage": "collages/collage_1797706381749587.webp"
     }
   ],
   "baseline": {
@@ -26939,9 +26946,9 @@
   "match_rival": "Real Sociedad",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Real Sociedad",
-    "compte_enrere": "0d 0h 51m 32s",
+    "compte_enrere": "0d 0h 50m 18s",
     "kickoff_ts": 1797710400
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:07:59"
+  "ultima_actualitzacio": "20:08:59"
 }
