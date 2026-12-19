@@ -7036,6 +7036,13 @@
       "hora": "22:13",
       "ts": "2026-12-19T22:13:09.419008",
       "collage": "collages/collage_1797714788849190.webp"
+    },
+    {
+      "text": "63è partit de Lliga per a João Cancelo amb el Barça. Supera Parera (1928-1933), Nicolau (1948-1952), Clos (1982-1988) i Mathieu (2014-2017). Empata amb Pujol (1964-1973), Rojo (1983-1987) i Nando (1990-1992) en el ➡️ 196è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "22:14",
+      "ts": "2026-12-19T22:13:09.419008",
+      "collage": "collages/collage_1797714789173101.webp"
     }
   ],
   "baseline": {
@@ -27020,5 +27027,5 @@
     "kickoff_ts": 1797711229
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "22:13:09"
+  "ultima_actualitzacio": "22:14:09"
 }
