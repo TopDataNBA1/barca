@@ -7071,6 +7071,13 @@
       "hora": "22:32",
       "ts": "2026-12-19T22:31:07.888307",
       "collage": "collages/collage_1797715867660380.webp"
+    },
+    {
+      "text": "267è partit oficial per a Pedri amb el Barça. . Ocupa el ➡️ 51è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "22:41",
+      "ts": "2026-12-19T22:41:03.580356",
+      "collage": "collages/collage_1797716463198483.webp"
     }
   ],
   "baseline": {
@@ -7427,7 +7434,7 @@
       },
       "Pedro González López": {
         "alias": "Pedri",
-        "pj": 266,
+        "pj": 267,
         "g": 29,
         "inici": "2020",
         "final": "2027"
@@ -10346,7 +10353,7 @@
       },
       "Xavier Espart Font": {
         "alias": "Espart",
-        "pj": 15,
+        "pj": 16,
         "g": 2,
         "inici": "2025",
         "final": "2027"
@@ -14044,7 +14051,7 @@
       },
       "Pedro González López": {
         "alias": "Pedri",
-        "pj": 181,
+        "pj": 182,
         "g": 23,
         "inici": "2020",
         "final": "2027"
@@ -16851,7 +16858,7 @@
       },
       "Xavier Espart Font": {
         "alias": "Espart",
-        "pj": 12,
+        "pj": 13,
         "g": 1,
         "inici": "2025",
         "final": "2027"
@@ -27055,5 +27062,5 @@
     "kickoff_ts": 1797711229
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "22:32:09"
+  "ultima_actualitzacio": "22:41:04"
 }
