@@ -7078,6 +7078,13 @@
       "hora": "22:41",
       "ts": "2026-12-19T22:41:03.580356",
       "collage": "collages/collage_1797716463198483.webp"
+    },
+    {
+      "text": "182è partit de Lliga per a Pedri amb el Barça. Empata amb Kluivert (1998-2004) en el ➡️ 57è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "22:42",
+      "ts": "2026-12-19T22:41:03.580356",
+      "collage": "collages/collage_1797716463398424.webp"
     }
   ],
   "baseline": {
@@ -27062,5 +27069,5 @@
     "kickoff_ts": 1797711229
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "22:41:04"
+  "ultima_actualitzacio": "22:42:04"
 }
