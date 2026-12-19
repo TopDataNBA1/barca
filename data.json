@@ -6875,6 +6875,13 @@
       "hora": "19:55",
       "ts": "2026-12-19T19:52:58.371447",
       "collage": "collages/collage_1797706378196133.webp"
+    },
+    {
+      "text": "116è partit oficial per a Gerard Martín amb el Barça. Supera Zabalo (1929-1945) i ara ocupa el ➡️ 164è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "19:56",
+      "ts": "2026-12-19T19:52:58.879099",
+      "collage": "collages/collage_1797706378434969.webp"
     }
   ],
   "baseline": {
@@ -26855,9 +26862,9 @@
   "match_rival": "Real Sociedad",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Real Sociedad",
-    "compte_enrere": "0d 1h 4m 28s",
+    "compte_enrere": "0d 1h 3m 14s",
     "kickoff_ts": 1797710399
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "19:55:58"
+  "ultima_actualitzacio": "19:56:58"
 }
