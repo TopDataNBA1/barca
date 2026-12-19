@@ -6847,6 +6847,20 @@
       "tipus": "prioritaria",
       "hora": "22:53",
       "ts": "2026-12-15T22:53:12.962408"
+    },
+    {
+      "text": "69è partit oficial per a Joan Garcia amb el Barça. Supera Aloísio (1988-1990), Sonny Anderson (1997-1999) i Rochemback (2001-2003). Empata amb Martín (1949-1954) en el ➡️ 247è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "19:52",
+      "ts": "2026-12-19T19:52:57.819191",
+      "collage": "collages/collage_1797706377307206.webp"
+    },
+    {
+      "text": "47è partit de Lliga per a Joan Garcia amb el Barça. Supera Franco (1934-1944), Vicente (1961-1966), Krankl (1978-1981), Romário (1993-1995), Simão (1999-2001), Denis Suárez (2016-2019), André Gomes (2016-2018) i Mingueza (2019-2022). Empata amb Sonny Anderson (1997-1999) en el ➡️ 243è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "19:53",
+      "ts": "2026-12-19T19:52:57.819191",
+      "collage": "collages/collage_1797706377602273.webp"
     }
   ],
   "baseline": {
@@ -7399,7 +7413,7 @@
       },
       "Jules Olivier Koundé": {
         "alias": "Koundé",
-        "pj": 204,
+        "pj": 205,
         "g": 11,
         "inici": "2022",
         "final": "2027"
@@ -7427,7 +7441,7 @@
       },
       "Raphael Dias Belloli": {
         "alias": "Raphinha",
-        "pj": 198,
+        "pj": 199,
         "g": 102,
         "inici": "2022",
         "final": "2027"
@@ -7539,7 +7553,7 @@
       },
       "Eric Garcia Martret": {
         "alias": "Eric Garcia",
-        "pj": 183,
+        "pj": 184,
         "g": 8,
         "inici": "2021",
         "final": "2027"
@@ -7728,7 +7742,7 @@
       },
       "Fermín López Marín": {
         "alias": "Fermín",
-        "pj": 157,
+        "pj": 158,
         "g": 44,
         "inici": "2023",
         "final": "2027"
@@ -7791,7 +7805,7 @@
       },
       "Pau Cubarsí Paredes": {
         "alias": "Cubarsí",
-        "pj": 146,
+        "pj": 147,
         "g": 2,
         "inici": "2023",
         "final": "2027"
@@ -7994,7 +8008,7 @@
       },
       "Gerard Martín Langreo": {
         "alias": "Gerard Martín",
-        "pj": 115,
+        "pj": 116,
         "g": 2,
         "inici": "2024",
         "final": "2027"
@@ -8064,7 +8078,7 @@
       },
       "Daniel Olmo Carvajal": {
         "alias": "Dani Olmo",
-        "pj": 108,
+        "pj": 109,
         "g": 22,
         "inici": "2024",
         "final": "2027"
@@ -8596,7 +8610,7 @@
       },
       "Joan Garcia Pons": {
         "alias": "Joan Garcia",
-        "pj": 68,
+        "pj": 69,
         "g": 0,
         "inici": "2025",
         "final": "2027"
@@ -9765,14 +9779,14 @@
       },
       "Anthony Michael Gordon": {
         "alias": "Gordon",
-        "pj": 23,
+        "pj": 24,
         "g": 6,
         "inici": "2026",
         "final": "2027"
       },
       "Karim-David Adeyemi": {
         "alias": "Adeyemi",
-        "pj": 23,
+        "pj": 24,
         "g": 7,
         "inici": "2026",
         "final": "2027"
@@ -9919,7 +9933,7 @@
       },
       "Rodrigo Hernández Cascante": {
         "alias": "Rodri",
-        "pj": 19,
+        "pj": 20,
         "g": 1,
         "inici": "2026",
         "final": "2027"
@@ -14065,14 +14079,14 @@
       },
       "Raphael Dias Belloli": {
         "alias": "Raphinha",
-        "pj": 138,
+        "pj": 139,
         "g": 66,
         "inici": "2022",
         "final": "2027"
       },
       "Jules Olivier Koundé": {
         "alias": "Koundé",
-        "pj": 137,
+        "pj": 138,
         "g": 6,
         "inici": "2022",
         "final": "2027"
@@ -14107,7 +14121,7 @@
       },
       "Eric Garcia Martret": {
         "alias": "Eric Garcia",
-        "pj": 129,
+        "pj": 130,
         "g": 5,
         "inici": "2021",
         "final": "2027"
@@ -14345,7 +14359,7 @@
       },
       "Fermín López Marín": {
         "alias": "Fermín",
-        "pj": 103,
+        "pj": 104,
         "g": 30,
         "inici": "2023",
         "final": "2027"
@@ -14373,7 +14387,7 @@
       },
       "Pau Cubarsí Paredes": {
         "alias": "Cubarsí",
-        "pj": 98,
+        "pj": 99,
         "g": 1,
         "inici": "2023",
         "final": "2027"
@@ -14618,7 +14632,7 @@
       },
       "Gerard Martín Langreo": {
         "alias": "Gerard Martín",
-        "pj": 76,
+        "pj": 77,
         "g": 2,
         "inici": "2024",
         "final": "2027"
@@ -14674,7 +14688,7 @@
       },
       "Daniel Olmo Carvajal": {
         "alias": "Dani Olmo",
-        "pj": 72,
+        "pj": 73,
         "g": 19,
         "inici": "2024",
         "final": "2027"
@@ -15178,7 +15192,7 @@
       },
       "Joan Garcia Pons": {
         "alias": "Joan Garcia",
-        "pj": 46,
+        "pj": 47,
         "g": 0,
         "inici": "2025",
         "final": "2027"
@@ -16270,7 +16284,7 @@
       },
       "Karim-David Adeyemi": {
         "alias": "Adeyemi",
-        "pj": 17,
+        "pj": 18,
         "g": 3,
         "inici": "2026",
         "final": "2027"
@@ -16340,7 +16354,7 @@
       },
       "Anthony Michael Gordon": {
         "alias": "Gordon",
-        "pj": 16,
+        "pj": 17,
         "g": 3,
         "inici": "2026",
         "final": "2027"
@@ -16480,7 +16494,7 @@
       },
       "Rodrigo Hernández Cascante": {
         "alias": "Rodri",
-        "pj": 14,
+        "pj": 15,
         "g": 1,
         "inici": "2026",
         "final": "2027"
@@ -26827,9 +26841,9 @@
   "match_rival": "Real Sociedad",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Real Sociedad",
-    "compte_enrere": "0d 1h 7m 40s",
-    "kickoff_ts": 1797710400
+    "compte_enrere": "0d 1h 5m 42s",
+    "kickoff_ts": 1797710399
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "22:53:17"
+  "ultima_actualitzacio": "19:53:58"
 }
