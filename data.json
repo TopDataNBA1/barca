@@ -7099,6 +7099,20 @@
       "hora": "22:44",
       "ts": "2026-12-19T22:41:04.298123",
       "collage": "collages/collage_1797716464068210.webp"
+    },
+    {
+      "text": "17è partit oficial per a Gabriel Jesus amb el Barça. Supera Forns (1908-1913), Surroca (1921-1926), Pagès (1934-1936), Argemí (1935-1940), Badenes (1946-1949), Moll (1954-1956), García Castany (1968-1971), Fontàs (2008-2013), Vitor Roque (2023-2024) i Espart (2025-2027). Empata amb Martínez (1915-1922), Lecuona (1934-1935), Herrerita (1939-1940), Homedes (1939-1940), Aloy (1950-1954) i Estrems (1956-1960) en el ➡️ 451è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "22:51",
+      "ts": "2026-12-19T22:51:00.785550",
+      "collage": "collages/collage_1797717060242599.webp"
+    },
+    {
+      "text": "11è partit de Lliga per a Gabriel Jesus amb el Barça. Supera Argemí (1935-1940), Argila (1940-1944), Marañón (1960-1964), García Castany (1968-1971), Palau (1968-1969), Romea (1969-1970) i Roura (1988-1992). Empata amb Va (1940-1941), Virgós (1945-1950), López López (1984-1988), Toni Velamazán (1995-1996), Déhu (1999-2000) i Carles Pérez (2018-2020) en el ➡️ 460è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "22:52",
+      "ts": "2026-12-19T22:51:00.785550",
+      "collage": "collages/collage_1797717060544586.webp"
     }
   ],
   "baseline": {
@@ -27083,5 +27097,5 @@
     "kickoff_ts": 1797711229
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "22:44:04"
+  "ultima_actualitzacio": "22:52:05"
 }
