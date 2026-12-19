@@ -6931,6 +6931,13 @@
       "hora": "20:03",
       "ts": "2026-12-19T19:53:00.394187",
       "collage": "collages/collage_1797706380191611.webp"
+    },
+    {
+      "text": "158è partit oficial per a Fermín amb el Barça. Supera Calderé (1983-1988). Empata amb Ramos (1976-1982) en el ➡️ 124è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "20:04",
+      "ts": "2026-12-19T19:53:00.948224",
+      "collage": "collages/collage_1797706380469362.webp"
     }
   ],
   "baseline": {
@@ -26911,9 +26918,9 @@
   "match_rival": "Real Sociedad",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Real Sociedad",
-    "compte_enrere": "0d 0h 55m 51s",
+    "compte_enrere": "0d 0h 54m 37s",
     "kickoff_ts": 1797710400
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:03:59"
+  "ultima_actualitzacio": "20:04:59"
 }
