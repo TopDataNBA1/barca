@@ -6917,6 +6917,13 @@
       "hora": "20:01",
       "ts": "2026-12-19T19:52:59.812801",
       "collage": "collages/collage_1797706379619876.webp"
+    },
+    {
+      "text": "109è partit oficial per a Dani Olmo amb el Barça. Supera Samitier (1919-1932), Heredia (1974-1980), Roger (1994-1999) i Christensen (2022-2027) i ara ocupa el ➡️ 171è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "20:02",
+      "ts": "2026-12-19T19:53:00.394187",
+      "collage": "collages/collage_1797706379923472.webp"
     }
   ],
   "baseline": {
@@ -26897,9 +26904,9 @@
   "match_rival": "Real Sociedad",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Real Sociedad",
-    "compte_enrere": "0d 0h 57m 42s",
+    "compte_enrere": "0d 0h 57m 5s",
     "kickoff_ts": 1797710400
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:01:58"
+  "ultima_actualitzacio": "20:02:59"
 }
