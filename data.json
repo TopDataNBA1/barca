@@ -6889,6 +6889,13 @@
       "hora": "19:57",
       "ts": "2026-12-19T19:52:58.879099",
       "collage": "collages/collage_1797706378698937.webp"
+    },
+    {
+      "text": "205è partit oficial per a Koundé amb el Barça. . Ocupa el ➡️ 79è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "19:58",
+      "ts": "2026-12-19T19:52:59.298955",
+      "collage": "collages/collage_1797706378928191.webp"
     }
   ],
   "baseline": {
@@ -26869,9 +26876,9 @@
   "match_rival": "Real Sociedad",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Real Sociedad",
-    "compte_enrere": "0d 1h 2m 1s",
+    "compte_enrere": "0d 1h 1m 24s",
     "kickoff_ts": 1797710400
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "19:57:58"
+  "ultima_actualitzacio": "19:58:58"
 }
