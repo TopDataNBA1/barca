@@ -7113,6 +7113,13 @@
       "hora": "22:52",
       "ts": "2026-12-19T22:51:00.785550",
       "collage": "collages/collage_1797717060544586.webp"
+    },
+    {
+      "text": "184è partit oficial per a Gavi amb el Barça. Supera Neeskens (1974-1979) i Urruti (1981-1988). Empata amb Eric Garcia (2021-2027) en el ➡️ 97è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "22:59",
+      "ts": "2026-12-19T22:59:06.696874",
+      "collage": "collages/collage_1797717546223043.webp"
     }
   ],
   "baseline": {
@@ -7812,7 +7819,7 @@
       },
       "Pablo Martín Páez Gavira": {
         "alias": "Gavi",
-        "pj": 183,
+        "pj": 184,
         "g": 11,
         "inici": "2021",
         "final": "2027"
@@ -14380,7 +14387,7 @@
       },
       "Pablo Martín Páez Gavira": {
         "alias": "Gavi",
-        "pj": 129,
+        "pj": 130,
         "g": 7,
         "inici": "2021",
         "final": "2027"
@@ -27097,5 +27104,5 @@
     "kickoff_ts": 1797711229
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "22:52:05"
+  "ultima_actualitzacio": "22:59:10"
 }
