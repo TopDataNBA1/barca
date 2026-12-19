@@ -6910,6 +6910,13 @@
       "hora": "20:00",
       "ts": "2026-12-19T19:52:59.812801",
       "collage": "collages/collage_1797706379375527.webp"
+    },
+    {
+      "text": "99è partit de Lliga per a Cubarsí amb el Barça. Supera Simonsen (1979-1982) i ara ocupa el ➡️ 136è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "20:01",
+      "ts": "2026-12-19T19:52:59.812801",
+      "collage": "collages/collage_1797706379619876.webp"
     }
   ],
   "baseline": {
@@ -26890,9 +26897,9 @@
   "match_rival": "Real Sociedad",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Real Sociedad",
-    "compte_enrere": "0d 0h 58m 56s",
+    "compte_enrere": "0d 0h 57m 42s",
     "kickoff_ts": 1797710400
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:00:58"
+  "ultima_actualitzacio": "20:01:58"
 }
