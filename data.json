@@ -7001,6 +7001,20 @@
       "hora": "20:14",
       "ts": "2026-12-19T19:53:03.945210",
       "collage": "collages/collage_1797706383733280.webp"
+    },
+    {
+      "text": "⚽ 103è gol de Raphinha amb el Barça. . Ocupa el ➡️ 19è lloc històric del club.",
+      "tipus": "prioritaria",
+      "hora": "21:07",
+      "ts": "2026-12-19T21:07:39.077687",
+      "collage": "collages/collage_1797710858640825.webp"
+    },
+    {
+      "text": "⚽ 67è gol de Raphinha a la Lliga amb el Barça. Empata amb Koeman (1989-1995) en el ➡️ 21è lloc històric del club a la Lliga.",
+      "tipus": "prioritaria",
+      "hora": "21:07",
+      "ts": "2026-12-19T21:07:39.077687",
+      "collage": "collages/collage_1797710858874768.webp"
     }
   ],
   "baseline": {
@@ -7582,7 +7596,7 @@
       "Raphael Dias Belloli": {
         "alias": "Raphinha",
         "pj": 199,
-        "g": 102,
+        "g": 103,
         "inici": "2022",
         "final": "2027"
       },
@@ -14220,7 +14234,7 @@
       "Raphael Dias Belloli": {
         "alias": "Raphinha",
         "pj": 139,
-        "g": 66,
+        "g": 67,
         "inici": "2022",
         "final": "2027"
       },
@@ -26977,7 +26991,7 @@
       }
     }
   },
-  "match_status": "U",
+  "match_status": "L",
   "match_rival": "Real Sociedad",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Real Sociedad",
@@ -26985,5 +26999,5 @@
     "kickoff_ts": 1797710784
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:14:00"
+  "ultima_actualitzacio": "21:07:42"
 }
