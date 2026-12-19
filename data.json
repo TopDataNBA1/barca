@@ -7029,6 +7029,13 @@
       "hora": "21:10",
       "ts": "2026-12-19T21:10:44.431987",
       "collage": "collages/collage_1797711044259047.webp"
+    },
+    {
+      "text": "86è partit oficial per a João Cancelo amb el Barça. Supera Goiburu (1929-1934), Pichi Alonso (1982-1986), López Rekarte (1988-1991), Dani (1999-2004) i Zambrotta (2006-2008). Empata amb Benito (1939-1946), Periko Alonso (1982-1985), Nando (1990-1992) i Tello (2011-2014) en el ➡️ 206è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "22:13",
+      "ts": "2026-12-19T22:13:09.419008",
+      "collage": "collages/collage_1797714788849190.webp"
     }
   ],
   "baseline": {
@@ -8519,7 +8526,7 @@
       },
       "João Pedro Cavaco Cancelo": {
         "alias": "João Cancelo",
-        "pj": 85,
+        "pj": 86,
         "g": 8,
         "inici": "2023",
         "final": "2027"
@@ -15017,7 +15024,7 @@
       },
       "João Pedro Cavaco Cancelo": {
         "alias": "João Cancelo",
-        "pj": 62,
+        "pj": 63,
         "g": 5,
         "inici": "2023",
         "final": "2027"
@@ -27013,5 +27020,5 @@
     "kickoff_ts": 1797711229
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "21:10:47"
+  "ultima_actualitzacio": "22:13:09"
 }
