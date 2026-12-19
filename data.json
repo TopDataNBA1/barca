@@ -6987,6 +6987,20 @@
       "hora": "20:12",
       "ts": "2026-12-19T19:53:03.382391",
       "collage": "collages/collage_1797706383157302.webp"
+    },
+    {
+      "text": "199è partit oficial per a Raphinha amb el Barça. Empata amb Gensana (1956-1966) i Eto'o (2004-2009) en el ➡️ 81è lloc històric del club.",
+      "tipus": "programada",
+      "hora": "20:13",
+      "ts": "2026-12-19T19:53:03.945210",
+      "collage": "collages/collage_1797706383463368.webp"
+    },
+    {
+      "text": "139è partit de Lliga per a Raphinha amb el Barça. Supera Raich (1934-1945). Empata amb Biosca (1950-1959) i Cruyff (1973-1978) en el ➡️ 90è lloc històric del club a la Lliga.",
+      "tipus": "programada",
+      "hora": "20:14",
+      "ts": "2026-12-19T19:53:03.945210",
+      "collage": "collages/collage_1797706383733280.webp"
     }
   ],
   "baseline": {
@@ -26967,9 +26981,9 @@
   "match_rival": "Real Sociedad",
   "proper_partit": {
     "descripcio": "Lliga · Barça - Real Sociedad",
-    "compte_enrere": "0d 0h 47m 13s",
+    "compte_enrere": "0d 0h 45m 59s",
     "kickoff_ts": 1797710400
   },
   "match_comp": "Lliga",
-  "ultima_actualitzacio": "20:12:00"
+  "ultima_actualitzacio": "20:14:00"
 }
